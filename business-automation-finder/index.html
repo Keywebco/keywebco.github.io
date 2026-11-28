@@ -6,6 +6,8 @@
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="data:," />
     <title>Business Automation Finder</title>
+        <!-- Federation shared look (Phase 1): one theme and chrome for every site. -->
+    <link rel="stylesheet" href="https://next-xus.net/federation-ui/theme.css" />
     <style>
       :root{
         --bg:#ffffff; --ink:#14201a; --muted:#3d4a43; --card:#f2f6f3; --line:#b9c8be;
@@ -117,7 +119,7 @@
       footer p{margin:0 0 8px}
     </style>
   </head>
-  <body>
+  <body class="nx-theme">
     <main>
       <h1>What kind of business do you have?</h1>
       <p class="lede">Pick the one closest to you. You will get the easiest route to run it — the place to sign up, what it costs, the steps in order, and the jobs you never have to do yourself. No dragging pictures around on a screen. No building a shop by hand.</p>
@@ -509,5 +511,6 @@
         }
       });
     </script>
+    <script src="https://next-xus.net/federation-ui/chrome.js"></script>
   </body>
 </html>
