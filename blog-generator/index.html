@@ -10,6 +10,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@600;700&display=swap" rel="stylesheet" />
+        <!-- Federation shared look (Phase 1): one theme and chrome for every site. -->
+    <link rel="stylesheet" href="https://next-xus.net/federation-ui/theme.css" />
     <style>
       :root {
         color-scheme: light dark;
@@ -252,7 +254,7 @@
       }
     </style>
   </head>
-  <body>
+  <body class="nx-theme">
     <div class="wrap">
       <header class="masthead">
         <p class="house">Next-Xus HumanCodex Federation</p>
@@ -1360,5 +1362,6 @@
 
       refresh();
     </script>
+    <script src="https://next-xus.net/federation-ui/chrome.js"></script>
   </body>
 </html>
