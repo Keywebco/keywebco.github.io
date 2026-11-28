@@ -9,6 +9,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@500;700&display=swap" rel="stylesheet" />
+        <!-- Federation shared look (Phase 1): one theme and chrome for every site. -->
+    <link rel="stylesheet" href="https://next-xus.net/federation-ui/theme.css" />
     <style>
       :root {
         --bg: #f2f5fa;
@@ -326,8 +328,9 @@
       }
     </style>
   </head>
-  <body>
+  <body class="nx-theme">
     <a class="skip-link" href="#tools-menu">Skip to the tools menu</a>
+    <main id="main">
 
     <header class="hero">
       <div class="hero-inner">
@@ -983,6 +986,7 @@
         <p>Each tool above carries its own embed line, so any single tool can live inside a post, a blog, or a podcast page — with the same honesty labels attached.</p>
       </footer>
     </div>
+    </main>
 
     <script>
     (function () {
@@ -1891,5 +1895,6 @@
       }
     })();
     </script>
+    <script src="https://next-xus.net/federation-ui/chrome.js"></script>
   </body>
 </html>
