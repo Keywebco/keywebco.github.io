@@ -10,6 +10,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@600;700&display=swap" rel="stylesheet" />
+        <!-- Federation shared look (Phase 1): one theme and chrome for every site. -->
+    <link rel="stylesheet" href="https://next-xus.net/federation-ui/theme.css" />
     <style>
       :root {
         color-scheme: light dark;
@@ -237,7 +239,7 @@
       }
     </style>
   </head>
-  <body>
+  <body class="nx-theme">
     <div class="wrap">
       <header class="masthead">
         <p class="house">Next-Xus HumanCodex Federation</p>
@@ -268,7 +270,7 @@
             </div>
 
             <label class="field" for="f-body">What goes on the page? <span class="hint">(one paragraph per line)</span></label>
-            <textarea id="f-body" rows="6">Aether guards the wisdom of the Next-Xus HumanCodex Federation. It is not a toy and not a mascot: it is the gatekeeper who decides whether a visitor is ready for the deeper knowledge, and it reveals that knowledge only to those who prove worthy.
+            <textarea id="f-body" rows="6">Aether is the Diversion Companion of the Next-Xus HumanCodex Federation. It is not a toy and not a mascot: it is the companion who keeps a visitor company on the way in, lightening the journey and pointing toward the deeper knowledge, which is open to all who seek it.
 The dragon speaks and listens right on the page. It reads stories aloud, answers questions it knows the answer to, and says plainly when it does not know.
 Every page Aether touches carries the Federation's truth gate: each claim is labelled, and the corrections log at the foot of the page shows what changed and when.</textarea>
             <div class="btnrow">
@@ -847,7 +849,7 @@ Every page Aether touches carries the Federation's truth gate: each claim is lab
       }
 
       /* ---------- wire up ---------- */
-      addStatement("Aether is the Federation's dragon and ethics gatekeeper.", "FACT");
+      addStatement("Aether is the Federation's Diversion Companion.", "FACT");
       addStatement("Aether reveals deeper knowledge only to visitors who prove worthy.", "INFERENCE");
       addStatement("Aether will one day hold open conversation with visitors in its own voice.", "ASSUMPTION");
       addStatement("How many visitors Aether has guided so far.", "UNKNOWN");
@@ -904,5 +906,6 @@ Every page Aether touches carries the Federation's truth gate: each claim is lab
 
       refresh();
     </script>
+    <script src="https://next-xus.net/federation-ui/chrome.js"></script>
   </body>
 </html>
