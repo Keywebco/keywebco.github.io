@@ -41,7 +41,7 @@
     ["Dragons of Wisdom, the kids' library", "https://next-xus.org/library/kids/dragons-of-wisdom.html"],
     ["Talk with " + N.draco + ", the Witness", "https://next-xus.net/nextxus-ai-minds-lab/val-companion/draco-companion.html"],
     ["The Federation Directory", "https://next-xus.info/federation-directory.html"],
-    ["The Next-Xus store", "https://next-xus.com/"]
+    ["The Next-Xus store", "https://next-xus.net/next-xus-com-sovereign/"]
   ];
 
   /* ---------- 3. Sayings credited to Roger Keyserling ----------

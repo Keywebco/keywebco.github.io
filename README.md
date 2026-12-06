@@ -6,7 +6,7 @@ Truth-first AI architecture. No subscriptions. No tracking.
 
 ## Live
 
-https://keywebco.github.io/
+https://next-xus.net/
 
 ## What's here
 
@@ -22,4 +22,4 @@ Static HTML, no build step. Edit the HTML directly and push. Keep the portal's l
 
 ---
 
-Part of the [NextXus Federation](https://keywebco.github.io).
+Part of the [NextXus Federation](https://next-xus.net/).
