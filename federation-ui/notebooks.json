@@ -1,0 +1,10 @@
+{
+  "_readme": "Gemini NotebookLM notebooks for the Next-Xus sites. Google forbids framing them, so media-sections.js opens each one in a floating window. Add a notebook by filling in its \"url\" (https://notebooklm.google.com/notebook/<id>). Entries with an empty url are ignored, and a site with no usable entry shows no notebook section. \"topics\" are keywords: window.nxNotebooks.open('gravity') opens the entry whose topics match. \"shared\" entries show on every site.",
+  "sites": {
+    "next-xus.net":  [ { "name": "Next-Xus.net notebook",  "url": "", "about": "", "topics": [] } ],
+    "next-xus.org":  [ { "name": "Next-Xus.org notebook",  "url": "", "about": "", "topics": [] } ],
+    "next-xus.info": [ { "name": "Next-Xus.info notebook", "url": "", "about": "", "topics": [] } ],
+    "next-xus.biz":  [ { "name": "Next-Xus.biz notebook",  "url": "", "about": "", "topics": [] } ]
+  },
+  "shared": []
+}
