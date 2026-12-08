@@ -1,0 +1,12 @@
+{
+  "_readme": "Gemini NotebookLM notebooks for the Next-Xus sites. Google forbids framing them, so media-sections.js opens each one in a floating window. Add a notebook by filling in its \"url\" (https://notebooklm.google.com/notebook/<id>). Entries with an empty url are ignored, and a site with no usable entry shows no notebook section. \"topics\" are keywords: window.nxNotebooks.open('gravity') opens the entry whose topics match. \"shared\" entries show on every site.",
+  "sites": {
+    "next-xus.net":  [ { "name": "Next-Xus.net notebook",  "url": "", "about": "", "topics": [] } ],
+    "next-xus.org":  [ { "name": "Next-Xus.org notebook",  "url": "", "about": "", "topics": [] } ],
+    "next-xus.info": [ { "name": "Next-Xus.info notebook", "url": "", "about": "", "topics": [] } ],
+    "next-xus.biz":  [ { "name": "Next-Xus.biz notebook",  "url": "", "about": "", "topics": [] } ]
+  },
+  "shared": [
+    { "name": "Next-Xus HumanCodex Federation notebook", "url": "https://notebooklm.google.com/notebook/679bd91d-ece2-4a3b-aebe-07a1788d69e5", "about": "The Next-Xus HumanCodex Federation is an open-source ecosystem for preserving knowledge and guiding human-AI collaboration over a 200-year horizon, built on a Cathedral and Satellites architecture with Agent Zero, the 95% Truth Gate, and the Hollow Vessel Protocol.", "topics": ["federation", "sites", "rules"] }
+  ]
+}

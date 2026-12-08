@@ -109,6 +109,7 @@ body.nx-theme .voice-bar{background:rgba(7,13,22,.97);border-top:1px solid var(-
 <li><a href="https://next-xus.net/federation-browser-base/">Browser Base</a></li>
 </ul>
 </div>
+<div data-nx-media="video" hidden></div>
 <div class="card">
 <h2>Books</h2>
 <ul>
@@ -116,6 +117,7 @@ body.nx-theme .voice-bar{background:rgba(7,13,22,.97);border-top:1px solid var(-
 <li><a href="https://keywebster.gumroad.com/l/kbycd">The Ascendence of Synthetic Intelligence</a></li>
 </ul>
 </div>
+<div data-nx-media="podcast"><noscript><h2>Listen: the Next-Xus podcast</h2><p><a href="https://next-xus.net/nextxus-music/podcast.html">Open the Podcast Center</a></p></noscript></div>
 <div class="card">
 <h2>Research notebooks</h2>
 <p>Roger's NotebookLM research notebooks. Google blocks embedding, so each opens in a small floating window in front of this page, not a new tab. Google asks you to sign in to view.</p>
@@ -131,6 +133,9 @@ function tell(t){var s=document.getElementById('nbStatus');if(s)s.textContent=t;
 document.querySelectorAll('[data-nb]').forEach(function(b){b.addEventListener('click',function(){var i=+b.getAttribute('data-nb'),nb=NB[i];if(!nb)return;var W=520,H=720,sw=(window.screen&&screen.availWidth)||1280;var p=window.open(nb.url,'nxnb_'+i,'popup,width='+W+',height='+H+',left='+Math.max(0,sw-W-20-i*30)+',top='+(60+i*30));if(p){try{p.focus();}catch(e){}tell(NOTE+' Opened '+nb.name+'.');}else tell(NOTE.slice(0,-1)+', but your browser blocked it. Allow pop-ups for this site and press the button again.');});});})();
 </script>
 </div>
+<div data-nx-media="academia"><noscript><h2>Read: Roger&rsquo;s research papers</h2><p><a href="https://independent.academia.edu/RogerKeyserling">Roger&rsquo;s Academia.edu profile</a></p></noscript></div>
+<div data-nx-media="music"><noscript><h2>Play: Roger&rsquo;s music</h2><p><a href="https://next-xus.net/nextxus-music/player.html">Open the music player</a></p></noscript></div>
+<div data-nx-media="notebook" hidden></div>
 </section>
 </main>
 
@@ -338,6 +343,7 @@ document.getElementById('sendChat').onclick = async () => {
 };
 chatInput.onkeypress = e => { if (e.key === 'Enter') document.getElementById('sendChat').click(); };
 </script>
+<script src="/federation-ui/media-sections.js" defer></script>
 <script src="/federation-ui/chrome.js" defer></script>
 </body>
 </html>
