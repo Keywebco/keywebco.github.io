@@ -133,9 +133,9 @@ function tell(t){var s=document.getElementById('nbStatus');if(s)s.textContent=t;
 document.querySelectorAll('[data-nb]').forEach(function(b){b.addEventListener('click',function(){var i=+b.getAttribute('data-nb'),nb=NB[i];if(!nb)return;var W=520,H=720,sw=(window.screen&&screen.availWidth)||1280;var p=window.open(nb.url,'nxnb_'+i,'popup,width='+W+',height='+H+',left='+Math.max(0,sw-W-20-i*30)+',top='+(60+i*30));if(p){try{p.focus();}catch(e){}tell(NOTE+' Opened '+nb.name+'.');}else tell(NOTE.slice(0,-1)+', but your browser blocked it. Allow pop-ups for this site and press the button again.');});});})();
 </script>
 </div>
-<div data-nx-media="notebook" hidden></div>
 <div data-nx-media="academia"><noscript><h2>Read: Roger&rsquo;s research papers</h2><p><a href="https://independent.academia.edu/RogerKeyserling">Roger&rsquo;s Academia.edu profile</a></p></noscript></div>
 <div data-nx-media="music"><noscript><h2>Play: Roger&rsquo;s music</h2><p><a href="https://next-xus.net/nextxus-music/player.html">Open the music player</a></p></noscript></div>
+<div data-nx-media="notebook" hidden></div>
 </section>
 </main>
 

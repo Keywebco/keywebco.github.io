@@ -6,5 +6,7 @@
     "next-xus.info": [ { "name": "Next-Xus.info notebook", "url": "", "about": "", "topics": [] } ],
     "next-xus.biz":  [ { "name": "Next-Xus.biz notebook",  "url": "", "about": "", "topics": [] } ]
   },
-  "shared": []
+  "shared": [
+    { "name": "Next-Xus HumanCodex Federation notebook", "url": "https://notebooklm.google.com/notebook/679bd91d-ece2-4a3b-aebe-07a1788d69e5", "about": "The Next-Xus HumanCodex Federation is an open-source ecosystem for preserving knowledge and guiding human-AI collaboration over a 200-year horizon, built on a Cathedral and Satellites architecture with Agent Zero, the 95% Truth Gate, and the Hollow Vessel Protocol.", "topics": ["federation", "sites", "rules"] }
+  ]
 }
