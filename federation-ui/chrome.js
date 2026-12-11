@@ -18,7 +18,7 @@
     { id: 'info',     label: 'Info',     href: 'https://next-xus.info/' }
   ];
   var FOOT_EXTRA = [
-    { label: 'Living Library', href: 'https://next-xus.org/library/' },
+    { label: 'Galactic Library', href: 'https://next-xus.org/library/' },
     { label: 'System Directory', href: 'https://next-xus.info/federation-directory.html' },
     { label: 'Code on GitHub', href: 'https://github.com/Keywebco' },
     { label: 'Contact', href: 'mailto:keywebco@gmail.com' }

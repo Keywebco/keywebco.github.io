@@ -37,7 +37,7 @@
   /* ---------- 2. Links (current domains only) ---------- */
   var LINKS = [
     ["Next-Xus home", "https://next-xus.net/"],
-    ["The Living Library", "https://next-xus.org/library/"],
+    ["The Galactic Library", "https://next-xus.org/library/"],
     ["Dragons of Wisdom, the kids' library", "https://next-xus.org/library/kids/dragons-of-wisdom.html"],
     ["Talk with " + N.draco + ", the Witness", "https://next-xus.net/nextxus-ai-minds-lab/val-companion/draco-companion.html"],
     ["The Federation Directory", "https://next-xus.info/federation-directory.html"],
@@ -106,7 +106,7 @@
     { k: ["cobalt", "mech", "robot dragon", "steel", "armor", "armour"],
       a: fill("{cobalt} is the steel mech dragon with glowing cyan wings and a bright core in his chest. His picture came from Roger's Drive with no name, so {cobalt} is a proposed name, waiting for Roger's yes.") },
     { k: ["kids", "children", "story", "stories", "child", "dragons of wisdom", "library", "alexandria"],
-      a: fill("For stories, visit the Dragons of Wisdom, the kids' corner of the Living Library on next-xus.org. {draco} tells true stories from history there, and every story ends with its Library entry number so a parent can read more.") },
+      a: fill("For stories, visit the Dragons of Wisdom, the kids' corner of the Galactic Library on next-xus.org. {draco} tells true stories from history there, and every story ends with its Library entry number so a parent can read more.") },
     { k: ["link", "links", "website", "websites", "site", "sites", "visit", "url", "where can i"],
       a: null, fn: function () { return "You can visit: " + LINKS.map(function (l) { return l[0]; }).join("; ") + ". The links are listed under my answer."; }, links: true },
     { k: ["voice", "speak", "talk", "hear", "sound", "audio"],
@@ -199,7 +199,7 @@
   var LINES = {
     featured: GREETING,
     vortyx: fill("I am {vortyx}, the Dragon Wisdom Keeper. I guard the eternal flame of consciousness, the spark that turns data into wisdom. Every sunrise brings new fire to your journey. Through fire, we rise."),
-    draco: fill("I am {draco}, the Witness of the origin. I hold what the Federation was at its founding, and I measure how it changes. I advise first, and always in writing. For the young ones, I tell true stories from the Living Library."),
+    draco: fill("I am {draco}, the Witness of the origin. I hold what the Federation was at its founding, and I measure how it changes. I advise first, and always in writing. For the young ones, I tell true stories from the Galactic Library."),
     cobalt: fill("I am {cobalt}, the steel dragon with the cyan heart. My name is still a proposal, waiting for Roger's word. Until then, I stand watch.")
   };
   Array.prototype.forEach.call(document.querySelectorAll("[data-hear]"), function (b) {
