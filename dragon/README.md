@@ -21,5 +21,5 @@ written into `index.html`; update those too if a name changes for good.)
 ## Rules this page keeps
 - No API keys, no server, no paid AI. Voice is the browser's own speechSynthesis.
 - 73 Sacred Directives (DIR-000, the Truth Gate, above them and not counted).
-- Links only to next-xus.net, next-xus.org, next-xus.com and next-xus.info,
+- Links only to next-xus.net, next-xus.org, next-xus.info and next-xus.biz,
   plus the YouTube source of Roger's sayings.
