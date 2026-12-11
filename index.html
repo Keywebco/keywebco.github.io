@@ -93,7 +93,7 @@ body.nx-theme .voice-bar{background:rgba(7,13,22,.97);border-top:1px solid var(-
 </div>
 <div class="card">
 <h2>What lives here</h2>
-<p>Games, music, the Galactic Living Library (poems and volumes), tools, and sovereign mirrors — all free, all yours to own. Volume 1 of the library is edited; the remaining volumes are in progress.</p>
+<p>Games, music, the Galactic Library (poems and volumes), tools, and sovereign mirrors — all free, all yours to own. Volume 1 of the library is edited; the remaining volumes are in progress.</p>
 </div>
 <div class="card">
 <h2>Federation Sites</h2>
@@ -272,12 +272,12 @@ async function hybridRespond(q) {
   const intent = await classifyIntent(q);
   if (intent === 'games') return 'The Federation has free games at next-xus.net/NextGames. Federation Defense, Token Defense, 2048 and new ones keep arriving. No accounts, no ads.';
   if (intent === 'music') return 'Music is at next-xus.net slash nextxus-music. AI-generated tracks from the Federation.';
-  if (intent === 'library') return 'The Galactic Living Library has poems and volumes. Volume 1 is edited. The other five volumes need editing and approval.';
+  if (intent === 'library') return 'The Galactic Library has poems and volumes. Volume 1 is edited. The other five volumes need editing and approval.';
   if (intent === 'ownership') return 'The point is to show what you can do for free or near-free. Own your code. Own your sites. Do not just lease them.';
   if (intent === 'directory') return 'The full map is at next-xus.info/federation-directory.html.';
   if (lower.includes('game')) return 'The Federation has free games at next-xus.net/NextGames. Federation Defense, Token Defense, 2048 and new ones keep arriving. No accounts, no ads.';
   if (lower.includes('music') || lower.includes('song')) return 'Music is at next-xus.net slash nextxus-music. AI-generated tracks from the Federation.';
-  if (lower.includes('library') || lower.includes('poem') || lower.includes('volume')) return 'The Galactic Living Library has poems and volumes. Volume 1 is edited. The other five volumes need editing and approval.';
+  if (lower.includes('library') || lower.includes('poem') || lower.includes('volume')) return 'The Galactic Library has poems and volumes. Volume 1 is edited. The other five volumes need editing and approval.';
   if (lower.includes('own') || lower.includes('free') || lower.includes('lease')) return 'The point is to show what you can do for free or near-free. Own your code. Own your sites. Do not just lease them.';
   if (lower.includes('directory') || lower.includes('map')) return 'The full map is at next-xus.info/federation-directory.html.';
   return 'I can tell you about games, music, the Galactic Library, tools, or the ownership principle. What interests you? Free voice is always available.';
