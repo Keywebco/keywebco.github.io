@@ -20,3 +20,12 @@ Source: Pontus's board entries of Dec 15, 2026 at about 5:35, 5:36 and 5:43 PM C
 ## Notes from the live check
 - FACT: next-xus.info is already copied on Vercel at nextxus-free-satellites.vercel.app, which returned 200. That copy has a non-Federation hostname.
 - FACT: the Pages build for nextxus-recycler shows "errored", but the page still serves the last good build.
+
+
+## Cloudflare Pages backup plan (Dec 15, 2026, later)
+Cloudflare Pages was chosen as the free backup host. That choice was Nova Aide's operational decision, not Roger's own words. Prepared, not connected:
+- `cloudflare/SETUP-LIST.md`: all 50 sites, with repo, branch, build settings, proposed project name, planned pages.dev address and planned Federation mirror address.
+- `cloudflare/CONNECT-GUIDE.md`: voice-friendly steps, separating what only Roger can do from what builders do after his go.
+- `faces.json` and `INDEX.yaml`: each face lists its planned Cloudflare mirror (planned: true, verified: false) and planned Federation mirror address.
+- The shells now list the planned pages.dev address as the last fallback, after GitHub. Nothing on Cloudflare exists yet.
+- The mirror script in `mirror/` is for git-push hosts such as Codeberg or GitLab. Cloudflare Pages connects to GitHub directly, so the script is not needed for it. It has not been run.

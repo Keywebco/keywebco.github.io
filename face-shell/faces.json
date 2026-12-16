@@ -9,7 +9,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "keywebco-github-io",
+    "url": "https://keywebco-github-io.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-biz",
@@ -21,7 +31,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-biz",
+    "url": "https://nextxus-biz.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://mirror.next-xus.biz/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-free-satellites",
@@ -33,7 +53,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-free-satellites",
+    "url": "https://nextxus-free-satellites.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://mirror.next-xus.info/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-humancodex",
@@ -45,7 +75,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-humancodex",
+    "url": "https://nextxus-humancodex.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://mirror.next-xus.org/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "aria-sanctuary-static",
@@ -57,7 +97,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "aria-sanctuary-static",
+    "url": "https://aria-sanctuary-static.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://aria-sanctuary-static.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "echo-64",
@@ -69,7 +119,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "echo-64",
+    "url": "https://echo-64.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://echo-64.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "federation-browser-base",
@@ -81,7 +141,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "federation-browser-base",
+    "url": "https://federation-browser-base.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://federation-browser-base.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "federation-gods-eye",
@@ -93,7 +163,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "federation-gods-eye",
+    "url": "https://federation-gods-eye.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://federation-gods-eye.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "federation-meeting-room-inner",
@@ -105,7 +185,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "federation-meeting-room-inner",
+    "url": "https://federation-meeting-room-inner.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://federation-meeting-room-inner.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "federation-meeting-room-outer",
@@ -117,7 +207,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "federation-meeting-room-outer",
+    "url": "https://federation-meeting-room-outer.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://federation-meeting-room-outer.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "federation-mind-mirror",
@@ -129,7 +229,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "federation-mind-mirror",
+    "url": "https://federation-mind-mirror.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://federation-mind-mirror.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "next-xus-com-sovereign",
@@ -141,7 +251,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "next-xus-com-sovereign",
+    "url": "https://next-xus-com-sovereign.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://next-xus-com-sovereign.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "NextGames",
@@ -153,7 +273,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextgames",
+    "url": "https://nextgames.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextgames.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-agent-zero",
@@ -165,7 +295,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-agent-zero",
+    "url": "https://nextxus-agent-zero.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-agent-zero.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-ai-course-hub",
@@ -177,7 +317,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-ai-course-hub",
+    "url": "https://nextxus-ai-course-hub.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-ai-course-hub.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-ai-minds-lab",
@@ -189,7 +339,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-ai-minds-lab",
+    "url": "https://nextxus-ai-minds-lab.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-ai-minds-lab.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-archives",
@@ -201,7 +361,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-archives",
+    "url": "https://nextxus-archives.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-archives.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-blog",
@@ -213,7 +383,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-blog",
+    "url": "https://nextxus-blog.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-blog.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-build-nova",
@@ -225,7 +405,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-build-nova",
+    "url": "https://nextxus-build-nova.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-build-nova.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-build-sim",
@@ -237,7 +427,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-build-sim",
+    "url": "https://nextxus-build-sim.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-build-sim.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-build-website",
@@ -249,7 +449,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-build-website",
+    "url": "https://nextxus-build-website.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-build-website.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-chat",
@@ -261,7 +471,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-chat",
+    "url": "https://nextxus-chat.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-chat.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-emmy-board",
@@ -273,7 +493,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-emmy-board",
+    "url": "https://nextxus-emmy-board.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-emmy-board.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-federation-hub",
@@ -285,7 +515,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-federation-hub",
+    "url": "https://nextxus-federation-hub.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-federation-hub.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-free-tools",
@@ -297,7 +537,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-free-tools",
+    "url": "https://nextxus-free-tools.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-free-tools.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-help-sovereign",
@@ -309,7 +559,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-help-sovereign",
+    "url": "https://nextxus-help-sovereign.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-help-sovereign.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-lasting-edition",
@@ -321,7 +581,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-lasting-edition",
+    "url": "https://nextxus-lasting-edition.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-lasting-edition.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-music",
@@ -333,7 +603,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-music",
+    "url": "https://nextxus-music.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-music.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-org-sovereign",
@@ -345,7 +625,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-org-sovereign",
+    "url": "https://nextxus-org-sovereign.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-org-sovereign.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-process",
@@ -357,7 +647,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-process",
+    "url": "https://nextxus-process.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-process.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-recycler",
@@ -369,7 +669,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-recycler",
+    "url": "https://nextxus-recycler.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-recycler.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-research-hub",
@@ -381,7 +691,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-research-hub",
+    "url": "https://nextxus-research-hub.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-research-hub.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-senate",
@@ -393,7 +713,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-senate",
+    "url": "https://nextxus-senate.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-senate.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-sim",
@@ -405,7 +735,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-sim",
+    "url": "https://nextxus-sim.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-sim.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "NextXus-Sovereign-Mirror",
@@ -417,7 +757,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-sovereign-mirror",
+    "url": "https://nextxus-sovereign-mirror.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-sovereign-mirror.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-space-sovereign",
@@ -429,7 +779,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-space-sovereign",
+    "url": "https://nextxus-space-sovereign.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-space-sovereign.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-staging",
@@ -441,7 +801,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-staging",
+    "url": "https://nextxus-staging.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-staging.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-studio-sovereign",
@@ -453,7 +823,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-studio-sovereign",
+    "url": "https://nextxus-studio-sovereign.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-studio-sovereign.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-tech-sovereign",
@@ -465,7 +845,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-tech-sovereign",
+    "url": "https://nextxus-tech-sovereign.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-tech-sovereign.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-tools",
@@ -477,7 +867,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-tools",
+    "url": "https://nextxus-tools.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-tools.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-truth-gate-core",
@@ -489,7 +889,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-truth-gate-core",
+    "url": "https://nextxus-truth-gate-core.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-truth-gate-core.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-unified-storefront",
@@ -501,7 +911,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-unified-storefront",
+    "url": "https://nextxus-unified-storefront.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-unified-storefront.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "nextxus-yaml",
@@ -513,7 +933,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "nextxus-yaml",
+    "url": "https://nextxus-yaml.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://nextxus-yaml.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "onekey",
@@ -525,7 +955,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "onekey",
+    "url": "https://onekey.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://onekey.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "plexus-relay",
@@ -537,7 +977,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "plexus-relay",
+    "url": "https://plexus-relay.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://plexus-relay.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "ring-of-12",
@@ -549,7 +999,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "ring-of-12",
+    "url": "https://ring-of-12.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://ring-of-12.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "ring-of-three",
@@ -561,7 +1021,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "ring-of-three",
+    "url": "https://ring-of-three.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://ring-of-three.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "roger-keyserling",
@@ -573,7 +1043,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "roger-keyserling",
+    "url": "https://roger-keyserling.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://roger-keyserling.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "sovereign-knowledge-os",
@@ -585,7 +1065,17 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "sovereign-knowledge-os",
+    "url": "https://sovereign-knowledge-os.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://sovereign-knowledge-os.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  },
  {
   "repo": "sovereigntools",
@@ -597,6 +1087,16 @@
   "serving": true,
   "checked": "2026-12-15 ~18:15 CT",
   "iframe_blocked": false,
-  "mirrors": []
+  "mirrors": [
+   {
+    "host": "cloudflare-pages",
+    "project": "sovereigntools",
+    "url": "https://sovereigntools.pages.dev/",
+    "planned": true,
+    "verified": false,
+    "federation_address": "https://sovereigntools.mirror.next-xus.net/",
+    "federation_verified": false
+   }
+  ]
  }
 ]
