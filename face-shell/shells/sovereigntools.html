@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sovereign Tools — The NextXus Federation Tool Suite</title><meta name="robots" content="noindex"><link rel="icon" href="data:,">
+<style>
+html,body{margin:0;height:100%}
+body{background:#03050c radial-gradient(ellipse 60% 45% at 18% 22%,rgba(120,60,200,.3),transparent 70%),radial-gradient(ellipse 55% 40% at 82% 30%,rgba(30,140,220,.26),transparent 70%),radial-gradient(ellipse 70% 50% at 55% 85%,rgba(220,70,140,.2),transparent 70%) fixed;color:#fff;font:700 1.15rem/1.4 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.win{position:fixed;inset:.5rem;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:rgba(6,10,22,.2);border:1px solid rgba(255,255,255,.26);box-shadow:0 8px 30px rgba(0,0,0,.4)}
+.bar{display:flex;flex-wrap:wrap;gap:.4rem 1rem;align-items:center;padding:.35rem .9rem;background:rgba(6,10,22,.5);text-shadow:0 1px 2px #000}
+.bar a{color:#ffd25e}.bar small{color:#e4ecf7;font-weight:600}
+iframe{flex:1;width:100%;border:0;background:transparent}
+.msg{margin:auto;padding:2rem;font-size:1.4rem;text-align:center}
+</style></head><body>
+<div class="win"><div class="bar"><span>Sovereign Tools — The NextXus Federation Tool Suite</span><small id="g"></small><a id="o" href="https://next-xus.net/sovereigntools/" target="_top">Open full page</a></div>
+<iframe id="f" title="Sovereign Tools — The NextXus Federation Tool Suite" allow="autoplay; fullscreen; clipboard-write; microphone"></iframe></div>
+<script>
+/* Face shell: the shell is the window, the core face is the room. Grounds are tried in order; the
+   primary (GitHub Pages) comes first, then verified duplicates. One setting: GROUNDS. No keys here, ever. */
+var GROUNDS=["https://next-xus.net/sovereigntools/"];
+(async function(){for(var i=0;i<GROUNDS.length;i++){var u=GROUNDS[i],c=new AbortController(),t=setTimeout(function(){c.abort()},7000);
+try{await fetch(u,{mode:"no-cors",cache:"no-store",signal:c.signal});clearTimeout(t);f.src=u;o.href=u;g.textContent=i?"backup ground "+i:"";return}catch(e){clearTimeout(t)}}
+document.querySelector(".win").innerHTML='<p class="msg">Every ground for this page is unreachable right now. Please try again later.</p>'})();
+</script></body></html>

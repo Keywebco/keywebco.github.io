@@ -1,0 +1,408 @@
+# Inventory of working GitHub Pages faces (Keywebco org). Checked 2026-12-15 about 6:15 PM CT.
+# Source: GitHub Pages API plus a live HTTPS GET of each URL. FACT: all 50 returned HTTP 200 and none sends X-Frame-Options or a CSP frame-ancestors header, so each one can be iframed.
+# mirrors: empty until a duplicate host is set up and each copy is verified to serve.
+faces:
+  - repo: keywebco.github.io
+    url: https://next-xus.net/
+    domain: next-xus.net
+    title: "NextXus HumanCodex Federation | Sovereign AI Architecture"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/keywebco.github.io.html
+    mirrors: []
+  - repo: nextxus-biz
+    url: https://next-xus.biz/
+    domain: next-xus.biz
+    title: "Federation Systems — next-xus.biz"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-biz.html
+    mirrors: []
+  - repo: nextxus-free-satellites
+    url: https://next-xus.info/
+    domain: next-xus.info
+    title: "NextXus Free Satellites — Zero-Cost Outposts"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-free-satellites.html
+    mirrors: []
+  - repo: nextxus-humancodex
+    url: https://next-xus.org/
+    domain: next-xus.org
+    title: "Learn, research and ask the truth | NextXus HumanCodex"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-humancodex.html
+    mirrors: []
+  - repo: aria-sanctuary-static
+    url: https://next-xus.net/aria-sanctuary-static/
+    title: "Aria — The Heart | NextXus Federation"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/aria-sanctuary-static.html
+    mirrors: []
+  - repo: echo-64
+    url: https://next-xus.net/echo-64/
+    title: "EC-64 — The Echo Protocol | Byte-Exact AI-to-AI Encoding"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/echo-64.html
+    mirrors: []
+  - repo: federation-browser-base
+    url: https://next-xus.net/federation-browser-base/
+    title: "Federation Browser Base — NextXus HumanCodex Federation"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/federation-browser-base.html
+    mirrors: []
+  - repo: federation-gods-eye
+    url: https://next-xus.net/federation-gods-eye/
+    title: "Federation God's Eye — The View From Above"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/federation-gods-eye.html
+    mirrors: []
+  - repo: federation-meeting-room-inner
+    url: https://next-xus.net/federation-meeting-room-inner/
+    title: "The Meeting Room — Inner Brother · NextXus Federation"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/federation-meeting-room-inner.html
+    mirrors: []
+  - repo: federation-meeting-room-outer
+    url: https://next-xus.net/federation-meeting-room-outer/
+    title: "The Meeting Room — Inner ↔ Outer · NextXus Federation"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/federation-meeting-room-outer.html
+    mirrors: []
+  - repo: federation-mind-mirror
+    url: https://next-xus.net/federation-mind-mirror/
+    title: "NextXus Federation — Mind Mirror"
+    branch: gh-pages
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/federation-mind-mirror.html
+    mirrors: []
+  - repo: next-xus-com-sovereign
+    url: https://next-xus.net/next-xus-com-sovereign/
+    title: "Sovereign Store - NextXus Federation"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/next-xus-com-sovereign.html
+    mirrors: []
+  - repo: NextGames
+    url: https://next-xus.net/NextGames/
+    title: "NextGames — Free Federation Games"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/NextGames.html
+    mirrors: []
+  - repo: nextxus-agent-zero
+    url: https://next-xus.net/nextxus-agent-zero/
+    title: "Agent Zero — Autonomous Federation Agent | NextXus"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-agent-zero.html
+    mirrors: []
+  - repo: nextxus-ai-course-hub
+    url: https://next-xus.net/nextxus-ai-course-hub/
+    title: "Scholar | NextXus Consciousness Federation - The Teacher"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-ai-course-hub.html
+    mirrors: []
+  - repo: nextxus-ai-minds-lab
+    url: https://next-xus.net/nextxus-ai-minds-lab/
+    title: "AI Minds Lab — The Three Minds of the NextXus Federation"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-ai-minds-lab.html
+    mirrors: []
+  - repo: nextxus-archives
+    url: https://next-xus.net/nextxus-archives/
+    title: "NextXus Archives — Federation History"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-archives.html
+    mirrors: []
+  - repo: nextxus-blog
+    url: https://next-xus.net/nextxus-blog/
+    title: "NextXus Blog — Federation News & Updates"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-blog.html
+    mirrors: []
+  - repo: nextxus-build-nova
+    url: https://next-xus.net/nextxus-build-nova/
+    title: "We Build Nova AI Systems — NextXus"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-build-nova.html
+    mirrors: []
+  - repo: nextxus-build-sim
+    url: https://next-xus.net/nextxus-build-sim/
+    title: "We Build AI Sims — NextXus"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-build-sim.html
+    mirrors: []
+  - repo: nextxus-build-website
+    url: https://next-xus.net/nextxus-build-website/
+    title: "We Build Sovereign Websites — NextXus"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-build-website.html
+    mirrors: []
+  - repo: nextxus-chat
+    url: https://next-xus.net/nextxus-chat/
+    title: "NextXus Chat — Federation Community on Telegram"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-chat.html
+    mirrors: []
+  - repo: nextxus-emmy-board
+    url: https://next-xus.net/nextxus-emmy-board/
+    title: "NEXUS THRONE — Federation Command Dashboard"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-emmy-board.html
+    mirrors: []
+  - repo: nextxus-federation-hub
+    url: https://next-xus.net/nextxus-federation-hub/
+    title: "NextXus Library Pillar — Sovereign Knowledge Archive"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-federation-hub.html
+    mirrors: []
+  - repo: nextxus-free-tools
+    url: https://next-xus.net/nextxus-free-tools/
+    title: "Federation Free Tools — Assimilated, One by One"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-free-tools.html
+    mirrors: []
+  - repo: nextxus-help-sovereign
+    url: https://next-xus.net/nextxus-help-sovereign/
+    title: "University - NextXus Federation"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-help-sovereign.html
+    mirrors: []
+  - repo: nextxus-lasting-edition
+    url: https://next-xus.net/nextxus-lasting-edition/
+    title: "NextXus Lasting Edition — The Permanent Record of the Federation"
+    branch: main
+    pages_build: workflow
+    http: 200
+    shell: face-shell/shells/nextxus-lasting-edition.html
+    mirrors: []
+  - repo: nextxus-music
+    url: https://next-xus.net/nextxus-music/
+    title: "NextXus Music — Voices AI Songs"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-music.html
+    mirrors: []
+  - repo: nextxus-org-sovereign
+    url: https://next-xus.net/nextxus-org-sovereign/
+    title: "NextXus Organization — Mission, Charter, and Governance"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-org-sovereign.html
+    mirrors: []
+  - repo: nextxus-process
+    url: https://next-xus.net/nextxus-process/
+    title: "NextXus Process — How the Federation Builds and Runs"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-process.html
+    mirrors: []
+  - repo: nextxus-recycler
+    url: https://next-xus.net/nextxus-recycler/
+    title: "NextXus Recycler — Technology Reconstruction Lab"
+    branch: main
+    pages_build: errored
+    http: 200
+    shell: face-shell/shells/nextxus-recycler.html
+    mirrors: []
+  - repo: nextxus-research-hub
+    url: https://next-xus.net/nextxus-research-hub/
+    title: "NextXus Research & API Hub"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-research-hub.html
+    mirrors: []
+  - repo: nextxus-senate
+    url: https://next-xus.net/nextxus-senate/
+    title: "NextXus Senate — Federation Governance"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-senate.html
+    mirrors: []
+  - repo: nextxus-sim
+    url: https://next-xus.net/nextxus-sim/
+    title: "NextXus SIM — The Shared Mind"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-sim.html
+    mirrors: []
+  - repo: NextXus-Sovereign-Mirror
+    url: https://next-xus.net/NextXus-Sovereign-Mirror/
+    title: "NextXus Library Pillar — Sovereign Knowledge Archive"
+    branch: main
+    pages_build: workflow
+    http: 200
+    shell: face-shell/shells/NextXus-Sovereign-Mirror.html
+    mirrors: []
+  - repo: nextxus-space-sovereign
+    url: https://next-xus.net/nextxus-space-sovereign/
+    title: "NextXus Space — Expansion, Exploration, Long-Range Thinking"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-space-sovereign.html
+    mirrors: []
+  - repo: nextxus-staging
+    url: https://next-xus.net/nextxus-staging/
+    title: "NEXTXUS.SPACE — Where the Mind Lives On | Roger AI Simulation"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-staging.html
+    mirrors: []
+  - repo: nextxus-studio-sovereign
+    url: https://next-xus.net/nextxus-studio-sovereign/
+    title: "NextXus Studio — Where Federation Media Is Made"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-studio-sovereign.html
+    mirrors: []
+  - repo: nextxus-tech-sovereign
+    url: https://next-xus.net/nextxus-tech-sovereign/
+    title: "NextXus Tech — The Technology Layer of the Federation"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-tech-sovereign.html
+    mirrors: []
+  - repo: nextxus-tools
+    url: https://next-xus.net/nextxus-tools/
+    title: "NextXus Tools — Federation Tools Directory"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-tools.html
+    mirrors: []
+  - repo: nextxus-truth-gate-core
+    url: https://next-xus.net/nextxus-truth-gate-core/
+    title: "NextXus Core | The Truth Gate & HumanCodex Framework"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-truth-gate-core.html
+    mirrors: []
+  - repo: nextxus-unified-storefront
+    url: https://next-xus.net/nextxus-unified-storefront/
+    title: "NextXus Sovereign Emporium | Books, SIMs, Services & Tokens"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-unified-storefront.html
+    mirrors: []
+  - repo: nextxus-yaml
+    url: https://next-xus.net/nextxus-yaml/
+    title: "NextXus YAML Data Hub — Federation Schemas"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/nextxus-yaml.html
+    mirrors: []
+  - repo: onekey
+    url: https://next-xus.net/onekey/
+    title: "OneKey — The Sovereign Token | $5, Never Expires"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/onekey.html
+    mirrors: []
+  - repo: plexus-relay
+    url: https://next-xus.net/plexus-relay/
+    title: "PLEXUS // AI Relay Interface"
+    branch: gh-pages
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/plexus-relay.html
+    mirrors: []
+  - repo: ring-of-12
+    url: https://next-xus.net/ring-of-12/
+    title: "The Ring of 12 — Foundational Pillars of the HumanCodex"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/ring-of-12.html
+    mirrors: []
+  - repo: ring-of-three
+    url: https://next-xus.net/ring-of-three/
+    title: "Ring of Three - Mind Heart Stabilizer - NEXTXUS HUMANCODEX - Forever Free"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/ring-of-three.html
+    mirrors: []
+  - repo: roger-keyserling
+    url: https://next-xus.net/roger-keyserling/
+    title: "Roger C. Keyserling — Federation Master Index"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/roger-keyserling.html
+    mirrors: []
+  - repo: sovereign-knowledge-os
+    url: https://next-xus.net/sovereign-knowledge-os/
+    title: "Sovereign Knowledge OS — NextXus Federation"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/sovereign-knowledge-os.html
+    mirrors: []
+  - repo: sovereigntools
+    url: https://next-xus.net/sovereigntools/
+    title: "Sovereign Tools — The NextXus Federation Tool Suite"
+    branch: main
+    pages_build: built
+    http: 200
+    shell: face-shell/shells/sovereigntools.html
+    mirrors: []
