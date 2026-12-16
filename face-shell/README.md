@@ -27,5 +27,5 @@ Cloudflare Pages was chosen as the free backup host. That choice was Nova Aide's
 - `cloudflare/SETUP-LIST.md`: all 50 sites, with repo, branch, build settings, proposed project name, planned pages.dev address and planned Federation mirror address.
 - `cloudflare/CONNECT-GUIDE.md`: voice-friendly steps, separating what only Roger can do from what builders do after his go.
 - `faces.json` and `INDEX.yaml`: each face lists its planned Cloudflare mirror (planned: true, verified: false) and planned Federation mirror address.
-- The shells now list the planned pages.dev address as the last fallback, after GitHub. Nothing on Cloudflare exists yet.
+- Update Dec 15, after Work Monitor's Rule 9 check: the shells list only the GitHub address, plus copies verified to be ours. Planned pages.dev addresses are kept only in SETUP-LIST.md, INDEX.yaml and faces.json, marked "add only after verified ours". A no-cors fetch cannot read the HTTP status, so a 404 or a stranger's site on a pages.dev name would count as reachable. Nothing on Cloudflare exists yet.
 - The mirror script in `mirror/` is for git-push hosts such as Codeberg or GitLab. Cloudflare Pages connects to GitHub directly, so the script is not needed for it. It has not been run.

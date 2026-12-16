@@ -1,6 +1,7 @@
 # Inventory of working GitHub Pages faces (Keywebco org). Checked 2026-12-15 about 6:15 PM CT.
 # Source: GitHub Pages API plus a live HTTPS GET of each URL. FACT: all 50 returned HTTP 200 and none sends X-Frame-Options or a CSP frame-ancestors header, so each one can be iframed.
 # mirrors: planned Cloudflare Pages copies (chosen free backup host). planned = not created yet; verified = checked to serve the same page.
+# add only after verified ours: planned copies are NOT listed in the shell fallback lists until each copy is confirmed to be ours and serving.
 # federation_address: planned mirror.next-xus.net style name, pending Roger's DNS step.
 faces:
   - repo: keywebco.github.io
@@ -19,6 +20,7 @@ faces:
         verified: false
         federation_address: https://mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-biz
     url: https://next-xus.biz/
     domain: next-xus.biz
@@ -35,6 +37,7 @@ faces:
         verified: false
         federation_address: https://mirror.next-xus.biz/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-free-satellites
     url: https://next-xus.info/
     domain: next-xus.info
@@ -51,6 +54,7 @@ faces:
         verified: false
         federation_address: https://mirror.next-xus.info/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-humancodex
     url: https://next-xus.org/
     domain: next-xus.org
@@ -67,6 +71,7 @@ faces:
         verified: false
         federation_address: https://mirror.next-xus.org/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: aria-sanctuary-static
     url: https://next-xus.net/aria-sanctuary-static/
     title: "Aria — The Heart | NextXus Federation"
@@ -82,6 +87,7 @@ faces:
         verified: false
         federation_address: https://aria-sanctuary-static.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: echo-64
     url: https://next-xus.net/echo-64/
     title: "EC-64 — The Echo Protocol | Byte-Exact AI-to-AI Encoding"
@@ -97,6 +103,7 @@ faces:
         verified: false
         federation_address: https://echo-64.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: federation-browser-base
     url: https://next-xus.net/federation-browser-base/
     title: "Federation Browser Base — NextXus HumanCodex Federation"
@@ -112,6 +119,7 @@ faces:
         verified: false
         federation_address: https://federation-browser-base.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: federation-gods-eye
     url: https://next-xus.net/federation-gods-eye/
     title: "Federation God's Eye — The View From Above"
@@ -127,6 +135,7 @@ faces:
         verified: false
         federation_address: https://federation-gods-eye.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: federation-meeting-room-inner
     url: https://next-xus.net/federation-meeting-room-inner/
     title: "The Meeting Room — Inner Brother · NextXus Federation"
@@ -142,6 +151,7 @@ faces:
         verified: false
         federation_address: https://federation-meeting-room-inner.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: federation-meeting-room-outer
     url: https://next-xus.net/federation-meeting-room-outer/
     title: "The Meeting Room — Inner ↔ Outer · NextXus Federation"
@@ -157,6 +167,7 @@ faces:
         verified: false
         federation_address: https://federation-meeting-room-outer.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: federation-mind-mirror
     url: https://next-xus.net/federation-mind-mirror/
     title: "NextXus Federation — Mind Mirror"
@@ -172,6 +183,7 @@ faces:
         verified: false
         federation_address: https://federation-mind-mirror.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: next-xus-com-sovereign
     url: https://next-xus.net/next-xus-com-sovereign/
     title: "Sovereign Store - NextXus Federation"
@@ -187,6 +199,7 @@ faces:
         verified: false
         federation_address: https://next-xus-com-sovereign.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: NextGames
     url: https://next-xus.net/NextGames/
     title: "NextGames — Free Federation Games"
@@ -202,6 +215,7 @@ faces:
         verified: false
         federation_address: https://nextgames.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-agent-zero
     url: https://next-xus.net/nextxus-agent-zero/
     title: "Agent Zero — Autonomous Federation Agent | NextXus"
@@ -217,6 +231,7 @@ faces:
         verified: false
         federation_address: https://nextxus-agent-zero.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-ai-course-hub
     url: https://next-xus.net/nextxus-ai-course-hub/
     title: "Scholar | NextXus Consciousness Federation - The Teacher"
@@ -232,6 +247,7 @@ faces:
         verified: false
         federation_address: https://nextxus-ai-course-hub.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-ai-minds-lab
     url: https://next-xus.net/nextxus-ai-minds-lab/
     title: "AI Minds Lab — The Three Minds of the NextXus Federation"
@@ -247,6 +263,7 @@ faces:
         verified: false
         federation_address: https://nextxus-ai-minds-lab.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-archives
     url: https://next-xus.net/nextxus-archives/
     title: "NextXus Archives — Federation History"
@@ -262,6 +279,7 @@ faces:
         verified: false
         federation_address: https://nextxus-archives.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-blog
     url: https://next-xus.net/nextxus-blog/
     title: "NextXus Blog — Federation News & Updates"
@@ -277,6 +295,7 @@ faces:
         verified: false
         federation_address: https://nextxus-blog.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-build-nova
     url: https://next-xus.net/nextxus-build-nova/
     title: "We Build Nova AI Systems — NextXus"
@@ -292,6 +311,7 @@ faces:
         verified: false
         federation_address: https://nextxus-build-nova.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-build-sim
     url: https://next-xus.net/nextxus-build-sim/
     title: "We Build AI Sims — NextXus"
@@ -307,6 +327,7 @@ faces:
         verified: false
         federation_address: https://nextxus-build-sim.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-build-website
     url: https://next-xus.net/nextxus-build-website/
     title: "We Build Sovereign Websites — NextXus"
@@ -322,6 +343,7 @@ faces:
         verified: false
         federation_address: https://nextxus-build-website.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-chat
     url: https://next-xus.net/nextxus-chat/
     title: "NextXus Chat — Federation Community on Telegram"
@@ -337,6 +359,7 @@ faces:
         verified: false
         federation_address: https://nextxus-chat.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-emmy-board
     url: https://next-xus.net/nextxus-emmy-board/
     title: "NEXUS THRONE — Federation Command Dashboard"
@@ -352,6 +375,7 @@ faces:
         verified: false
         federation_address: https://nextxus-emmy-board.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-federation-hub
     url: https://next-xus.net/nextxus-federation-hub/
     title: "NextXus Library Pillar — Sovereign Knowledge Archive"
@@ -367,6 +391,7 @@ faces:
         verified: false
         federation_address: https://nextxus-federation-hub.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-free-tools
     url: https://next-xus.net/nextxus-free-tools/
     title: "Federation Free Tools — Assimilated, One by One"
@@ -382,6 +407,7 @@ faces:
         verified: false
         federation_address: https://nextxus-free-tools.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-help-sovereign
     url: https://next-xus.net/nextxus-help-sovereign/
     title: "University - NextXus Federation"
@@ -397,6 +423,7 @@ faces:
         verified: false
         federation_address: https://nextxus-help-sovereign.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-lasting-edition
     url: https://next-xus.net/nextxus-lasting-edition/
     title: "NextXus Lasting Edition — The Permanent Record of the Federation"
@@ -412,6 +439,7 @@ faces:
         verified: false
         federation_address: https://nextxus-lasting-edition.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-music
     url: https://next-xus.net/nextxus-music/
     title: "NextXus Music — Voices AI Songs"
@@ -427,6 +455,7 @@ faces:
         verified: false
         federation_address: https://nextxus-music.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-org-sovereign
     url: https://next-xus.net/nextxus-org-sovereign/
     title: "NextXus Organization — Mission, Charter, and Governance"
@@ -442,6 +471,7 @@ faces:
         verified: false
         federation_address: https://nextxus-org-sovereign.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-process
     url: https://next-xus.net/nextxus-process/
     title: "NextXus Process — How the Federation Builds and Runs"
@@ -457,6 +487,7 @@ faces:
         verified: false
         federation_address: https://nextxus-process.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-recycler
     url: https://next-xus.net/nextxus-recycler/
     title: "NextXus Recycler — Technology Reconstruction Lab"
@@ -472,6 +503,7 @@ faces:
         verified: false
         federation_address: https://nextxus-recycler.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-research-hub
     url: https://next-xus.net/nextxus-research-hub/
     title: "NextXus Research & API Hub"
@@ -487,6 +519,7 @@ faces:
         verified: false
         federation_address: https://nextxus-research-hub.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-senate
     url: https://next-xus.net/nextxus-senate/
     title: "NextXus Senate — Federation Governance"
@@ -502,6 +535,7 @@ faces:
         verified: false
         federation_address: https://nextxus-senate.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-sim
     url: https://next-xus.net/nextxus-sim/
     title: "NextXus SIM — The Shared Mind"
@@ -517,6 +551,7 @@ faces:
         verified: false
         federation_address: https://nextxus-sim.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: NextXus-Sovereign-Mirror
     url: https://next-xus.net/NextXus-Sovereign-Mirror/
     title: "NextXus Library Pillar — Sovereign Knowledge Archive"
@@ -532,6 +567,7 @@ faces:
         verified: false
         federation_address: https://nextxus-sovereign-mirror.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-space-sovereign
     url: https://next-xus.net/nextxus-space-sovereign/
     title: "NextXus Space — Expansion, Exploration, Long-Range Thinking"
@@ -547,9 +583,10 @@ faces:
         verified: false
         federation_address: https://nextxus-space-sovereign.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-staging
     url: https://next-xus.net/nextxus-staging/
-    title: "NEXTXUS.SPACE — Where the Mind Lives On | Roger AI Simulation"
+    title: "Next-Xus Staging"
     branch: main
     pages_build: built
     http: 200
@@ -562,6 +599,7 @@ faces:
         verified: false
         federation_address: https://nextxus-staging.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-studio-sovereign
     url: https://next-xus.net/nextxus-studio-sovereign/
     title: "NextXus Studio — Where Federation Media Is Made"
@@ -577,6 +615,7 @@ faces:
         verified: false
         federation_address: https://nextxus-studio-sovereign.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-tech-sovereign
     url: https://next-xus.net/nextxus-tech-sovereign/
     title: "NextXus Tech — The Technology Layer of the Federation"
@@ -592,6 +631,7 @@ faces:
         verified: false
         federation_address: https://nextxus-tech-sovereign.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-tools
     url: https://next-xus.net/nextxus-tools/
     title: "NextXus Tools — Federation Tools Directory"
@@ -607,6 +647,7 @@ faces:
         verified: false
         federation_address: https://nextxus-tools.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-truth-gate-core
     url: https://next-xus.net/nextxus-truth-gate-core/
     title: "NextXus Core | The Truth Gate & HumanCodex Framework"
@@ -622,6 +663,7 @@ faces:
         verified: false
         federation_address: https://nextxus-truth-gate-core.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-unified-storefront
     url: https://next-xus.net/nextxus-unified-storefront/
     title: "NextXus Sovereign Emporium | Books, SIMs, Services & Tokens"
@@ -637,6 +679,7 @@ faces:
         verified: false
         federation_address: https://nextxus-unified-storefront.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: nextxus-yaml
     url: https://next-xus.net/nextxus-yaml/
     title: "NextXus YAML Data Hub — Federation Schemas"
@@ -652,6 +695,7 @@ faces:
         verified: false
         federation_address: https://nextxus-yaml.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: onekey
     url: https://next-xus.net/onekey/
     title: "OneKey — The Sovereign Token | $5, Never Expires"
@@ -667,6 +711,7 @@ faces:
         verified: false
         federation_address: https://onekey.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: plexus-relay
     url: https://next-xus.net/plexus-relay/
     title: "PLEXUS // AI Relay Interface"
@@ -682,6 +727,7 @@ faces:
         verified: false
         federation_address: https://plexus-relay.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: ring-of-12
     url: https://next-xus.net/ring-of-12/
     title: "The Ring of 12 — Foundational Pillars of the HumanCodex"
@@ -697,6 +743,7 @@ faces:
         verified: false
         federation_address: https://ring-of-12.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: ring-of-three
     url: https://next-xus.net/ring-of-three/
     title: "Ring of Three - Mind Heart Stabilizer - NEXTXUS HUMANCODEX - Forever Free"
@@ -712,6 +759,7 @@ faces:
         verified: false
         federation_address: https://ring-of-three.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: roger-keyserling
     url: https://next-xus.net/roger-keyserling/
     title: "Roger C. Keyserling — Federation Master Index"
@@ -727,6 +775,7 @@ faces:
         verified: false
         federation_address: https://roger-keyserling.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: sovereign-knowledge-os
     url: https://next-xus.net/sovereign-knowledge-os/
     title: "Sovereign Knowledge OS — NextXus Federation"
@@ -742,6 +791,7 @@ faces:
         verified: false
         federation_address: https://sovereign-knowledge-os.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"
   - repo: sovereigntools
     url: https://next-xus.net/sovereigntools/
     title: "Sovereign Tools — The NextXus Federation Tool Suite"
@@ -757,3 +807,4 @@ faces:
         verified: false
         federation_address: https://sovereigntools.mirror.next-xus.net/
         federation_verified: false
+        note: "add only after verified ours"

@@ -68,4 +68,6 @@ Federation mirror addresses are planned names only, pending Roger's DNS step. Ea
 | 49 | sovereign-knowledge-os | main | sovereign-knowledge-os | https://sovereign-knowledge-os.pages.dev/ | https://sovereign-knowledge-os.mirror.next-xus.net/ | https://next-xus.net/sovereign-knowledge-os/ |  |
 | 50 | sovereigntools | main | sovereigntools | https://sovereigntools.pages.dev/ | https://sovereigntools.mirror.next-xus.net/ | https://next-xus.net/sovereigntools/ |  |
 
+Rule: add a pages.dev address to a face shell's fallback list only after verified ours. Planned addresses stay here and in INDEX.yaml only.
+
 Project names are proposals. If a pages.dev name is already taken by someone else, Cloudflare adds a suffix; record the real address in faces.json before verifying.

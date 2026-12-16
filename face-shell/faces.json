@@ -17,7 +17,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -39,7 +40,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://mirror.next-xus.biz/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -61,7 +63,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://mirror.next-xus.info/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -83,7 +86,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://mirror.next-xus.org/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -105,7 +109,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://aria-sanctuary-static.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -127,7 +132,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://echo-64.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -149,7 +155,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://federation-browser-base.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -171,7 +178,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://federation-gods-eye.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -193,7 +201,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://federation-meeting-room-inner.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -215,7 +224,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://federation-meeting-room-outer.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -237,7 +247,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://federation-mind-mirror.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -259,7 +270,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://next-xus-com-sovereign.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -281,7 +293,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextgames.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -303,7 +316,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-agent-zero.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -325,7 +339,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-ai-course-hub.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -347,7 +362,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-ai-minds-lab.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -369,7 +385,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-archives.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -391,7 +408,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-blog.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -413,7 +431,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-build-nova.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -435,7 +454,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-build-sim.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -457,7 +477,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-build-website.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -479,7 +500,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-chat.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -501,7 +523,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-emmy-board.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -523,7 +546,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-federation-hub.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -545,7 +569,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-free-tools.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -567,7 +592,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-help-sovereign.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -589,7 +615,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-lasting-edition.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -611,7 +638,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-music.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -633,7 +661,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-org-sovereign.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -655,7 +684,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-process.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -677,7 +707,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-recycler.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -699,7 +730,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-research-hub.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -721,7 +753,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-senate.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -743,7 +776,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-sim.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -765,7 +799,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-sovereign-mirror.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -787,13 +822,14 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-space-sovereign.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
  {
   "repo": "nextxus-staging",
-  "title": "NEXTXUS.SPACE — Where the Mind Lives On | Roger AI Simulation",
+  "title": "Next-Xus Staging",
   "primary": "https://next-xus.net/nextxus-staging/",
   "custom_domain": null,
   "source_branch": "main",
@@ -809,7 +845,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-staging.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -831,7 +868,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-studio-sovereign.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -853,7 +891,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-tech-sovereign.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -875,7 +914,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-tools.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -897,7 +937,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-truth-gate-core.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -919,7 +960,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-unified-storefront.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -941,7 +983,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://nextxus-yaml.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -963,7 +1006,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://onekey.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -985,7 +1029,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://plexus-relay.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -1007,7 +1052,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://ring-of-12.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -1029,7 +1075,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://ring-of-three.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -1051,7 +1098,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://roger-keyserling.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -1073,7 +1121,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://sovereign-knowledge-os.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  },
@@ -1095,7 +1144,8 @@
     "planned": true,
     "verified": false,
     "federation_address": "https://sovereigntools.mirror.next-xus.net/",
-    "federation_verified": false
+    "federation_verified": false,
+    "note": "add only after verified ours"
    }
   ]
  }

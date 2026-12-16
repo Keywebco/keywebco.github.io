@@ -13,8 +13,8 @@ iframe{flex:1;width:100%;border:0;background:transparent}
 <iframe id="f" title="NextXus Recycler — Technology Reconstruction Lab" allow="autoplay; fullscreen; clipboard-write; microphone"></iframe></div>
 <script>
 /* Face shell: the shell is the window, the core face is the room. Grounds are tried in order; the
-   primary (GitHub Pages) comes first, then verified duplicates. One setting: GROUNDS. No keys here, ever. */
-var GROUNDS=["https://next-xus.net/nextxus-recycler/", "https://nextxus-recycler.pages.dev/"];
+   primary (GitHub Pages) comes first, then duplicates verified to be ours. Planned or unverified copies are never listed, because a no-cors fetch cannot read the status and counts a 404 or a stranger's site as reachable. One setting: GROUNDS. No keys here, ever. */
+var GROUNDS=["https://next-xus.net/nextxus-recycler/"];
 (async function(){for(var i=0;i<GROUNDS.length;i++){var u=GROUNDS[i],c=new AbortController(),t=setTimeout(function(){c.abort()},7000);
 try{await fetch(u,{mode:"no-cors",cache:"no-store",signal:c.signal});clearTimeout(t);f.src=u;o.href=u;g.textContent=i?"backup ground "+i:"";return}catch(e){clearTimeout(t)}}
 document.querySelector(".win").innerHTML='<p class="msg">Every ground for this page is unreachable right now. Please try again later.</p>'})();
