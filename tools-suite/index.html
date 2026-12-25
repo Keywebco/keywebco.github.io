@@ -925,7 +925,7 @@
           <h3 id="crypto-h">Pay with crypto</h3>
           <p class="crypto-intro">You can pay for a picture package directly with crypto. Send USDC from your own wallet to the Federation's receiving address below, then record your transaction ID on this page, further down.</p>
 
-          <p class="crypto-warning">USDC on Base only. Any other coin or any other network risks losing your money.</p>
+          <p class="crypto-warning">USDC on Base only (Coinbase). Any other coin or any other network risks losing your money.</p>
 
           <div class="crypto-layout">
             <div class="crypto-addr-side">
@@ -976,8 +976,8 @@
         </div>
 
         <h3>How payment works</h3>
-        <p>You can pay in dollars, or in Federation tokens. <strong>$5 = 1 Token.</strong> Tokens are bought on Gumroad, or with crypto.</p>
-        <p>There is <strong>no checkout on this page</strong> — no card form, and no payment is taken when you choose a package. Choosing only records your choice here. To get your package, pay with Federation tokens bought on Gumroad or with crypto. Wiring up the payment itself is the next step, and it is not built yet — nothing here pretends otherwise.</p>
+        <p>You can pay in dollars, or in Federation tokens. <strong>$5 = 1 Token.</strong> Tokens are bought on JIM, or with crypto.</p>
+        <p>There is <strong>no checkout on this page</strong> — no card form, and no payment is taken when you choose a package. Choosing only records your choice here. To get your package, pay with Federation tokens bought on JIM or with crypto. Wiring up the payment itself is the next step, and it is not built yet — nothing here pretends otherwise.</p>
       </section>
 
       <footer class="site">
@@ -1818,7 +1818,7 @@
           var detail = btn.getAttribute("data-detail");
           var msg = "You chose the " + name + " package: " + detail + ". " +
             "No payment has been taken — choosing only records your choice on this page. " +
-            "To get this package, pay with Federation tokens ($5 = 1 Token), bought on Gumroad or with crypto. " +
+            "To get this package, pay with Federation tokens ($5 = 1 Token), bought on JIM or with crypto. " +
             "Payment handling is the next step and is not built yet.";
           setStatus("pkg-status", msg);
           if (!speak(msg)) {
