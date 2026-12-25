@@ -12,11 +12,24 @@ follow the config. (With JavaScript off, the page shows the names
 written into `index.html`; update those too if a name changes for good.)
 
 ## What is here
-- `index.html` — the page: featured companion, question box, dragon roster.
+- `index.html` — the page: featured companion, question box, Aether
+  gallery, and the dragon roster.
 - `dragon.css` — the look (no web fonts, no outside assets).
 - `config.js` — the names.
 - `companion.js` — voice (browser speech only), questions, microphone.
-- `img/` — the pictures, all stored here (nothing is hotlinked).
+- `img/` — the pictures and Aether greeting films, all stored here
+  (nothing is hotlinked, and nothing depends on a muse.ai share link).
+
+## Aether gallery
+Pontus rebuilt a richer Aether page with many pictures and films.
+This folder keeps Aether's new stills and three greeting films, folded
+into this page rather than published as a second site. The gallery
+headings, captions and picture descriptions follow the featured name
+in `config.js`.
+
+Other films from that page, and proposed names such as Keeper of
+Infinite Lore, Aetherion, Codex Draconis, Draconis Sapientia, and
+Astralis Voraleth, are not in this roster. They wait on Roger's word.
 
 ## Rules this page keeps
 - No API keys, no server, no paid AI. Voice is the browser's own speechSynthesis.
