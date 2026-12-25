@@ -1,0 +1,62 @@
+/* Next-Xus house style (opt-in), Dec 15, 2026.
+   Source: Pontus's board entry of Dec 15, about 5:35 PM CT, tweak 4 (Roger's observations):
+   a dark background muted with nebula, transparent windows over it (almost fully transparent, with
+   just enough film to read the letters clearly), bigger elements, brighter colors, high-contrast
+   text, and motion at the top. Similar looks across sites, but each site keeps its own identity.
+   HOW TO USE: load after theme.css and add class="nx-house" to <body>. Faces adopt it one tweak
+   at a time: a face can take only the background, only .nx-glass windows, or only the motion strip.
+   Free and static: no web fonts, no images, no tracking. The nebula is drawn with CSS gradients. */
+:root{
+  --nxh-bg:#03050c;
+  --nxh-film:rgba(6,10,22,.34);          /* glass film: just enough to read letters */
+  --nxh-film-strong:rgba(6,10,22,.55);   /* for long reading text */
+  --nxh-edge:rgba(255,255,255,.26);
+  --nxh-text:#ffffff;
+  --nxh-dim:#e4ecf7;
+  --nxh-gold:#ffd25e;
+  --nxh-cyan:#6fe3ff;
+  --nxh-pink:#ff8ad8;
+  --nxh-green:#7dffb0;
+  --nxh-radius:18px;
+  --nxh-shadow:0 1px 2px #000,0 0 10px rgba(0,0,0,.55);
+}
+body.nx-house{
+  margin:0;color:var(--nxh-text);background-color:var(--nxh-bg);
+  background-image:
+    radial-gradient(ellipse 60% 45% at 18% 22%,rgba(120,60,200,.30),transparent 70%),
+    radial-gradient(ellipse 55% 40% at 82% 30%,rgba(30,140,220,.26),transparent 70%),
+    radial-gradient(ellipse 70% 50% at 55% 85%,rgba(220,70,140,.20),transparent 70%),
+    radial-gradient(1px 1px at 12% 40%,#fff,transparent),radial-gradient(1px 1px at 72% 18%,#fff,transparent),
+    radial-gradient(1px 1px at 40% 70%,#cfe,transparent),radial-gradient(1.5px 1.5px at 88% 76%,#fff,transparent),
+    radial-gradient(1px 1px at 26% 88%,#fff,transparent),radial-gradient(1px 1px at 60% 48%,#def,transparent);
+  background-attachment:fixed;
+  font-size:1.25rem;line-height:1.6;
+}
+body.nx-house h1{font-size:clamp(2rem,5vw,3.2rem);color:var(--nxh-gold);text-shadow:var(--nxh-shadow)}
+body.nx-house h2{font-size:clamp(1.6rem,3.6vw,2.3rem);color:var(--nxh-cyan);text-shadow:var(--nxh-shadow)}
+body.nx-house h3{font-size:1.45rem;color:var(--nxh-green)}
+body.nx-house a{color:var(--nxh-cyan);text-underline-offset:.18em}
+body.nx-house a:hover{color:var(--nxh-gold)}
+body.nx-house p,body.nx-house li{color:var(--nxh-text)}
+/* Glass window: transparent window over the nebula */
+.nx-glass{background:var(--nxh-film);border:1px solid var(--nxh-edge);border-radius:var(--nxh-radius);
+  padding:1.2rem 1.4rem;margin:1rem 0;text-shadow:var(--nxh-shadow);
+  -webkit-backdrop-filter:blur(3px) saturate(1.2);backdrop-filter:blur(3px) saturate(1.2);
+  box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.nx-glass--read{background:var(--nxh-film-strong)}
+.nx-glass .nx-big-btn,.nx-glass button{text-shadow:none}
+/* Bigger, brighter buttons */
+.nx-house .nx-big-btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:.7rem 1.4rem;
+  font:800 1.25rem/1.2 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;border-radius:14px;cursor:pointer;
+  color:#111;background:var(--nxh-gold);border:2px solid #fff3c4;text-decoration:none}
+.nx-house .nx-big-btn:hover{background:#ffe7a1}
+.nx-house .nx-big-btn--cyan{background:var(--nxh-cyan);border-color:#d8f8ff}
+/* Motion strip at the top: a small looping video that drifts toward all four sides in turn.
+   Put <div class="nx-motion"><video autoplay muted loop playsinline src="..."></video></div> at the top. */
+.nx-motion{position:relative;height:clamp(120px,24vh,240px);overflow:hidden;border-radius:var(--nxh-radius);
+  border:1px solid var(--nxh-edge);margin:.8rem 0 1.2rem}
+.nx-motion video,.nx-motion img{position:absolute;inset:-12%;width:124%;height:124%;object-fit:cover;
+  animation:nxh-four-sides 28s ease-in-out infinite}
+@keyframes nxh-four-sides{0%,100%{transform:translate(0,0)}25%{transform:translate(-8%,0)}50%{transform:translate(-8%,-8%)}75%{transform:translate(0,-8%)}}
+@media (prefers-reduced-motion:reduce){.nx-motion video,.nx-motion img{animation:none}}
+.nx-house :focus-visible{outline:4px solid var(--nxh-gold);outline-offset:3px}
