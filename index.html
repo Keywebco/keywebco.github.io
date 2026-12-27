@@ -34,9 +34,10 @@ a.pane{text-decoration:none;color:#fff}
 .exp{background:var(--neon);color:#000;font-weight:700}.close{background:#e02030;color:#fff;font-weight:800;margin-left:auto}
 .popbody{padding:14px;text-shadow:0 1px 5px #000;overflow:auto;max-height:55vh}.pop.full .popbody{max-height:76vh;font-size:1.12rem}
 .popbody a{color:var(--neon);font-weight:700}
-#talk{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;z-index:90;width:104px;height:104px;border-radius:50%;border:3px solid var(--neon);background:rgba(0,0,20,.45);color:#fff;font-size:1.25rem;font-weight:800;cursor:pointer;box-shadow:0 0 34px var(--neon);backdrop-filter:blur(4px)}
+#talk{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:90;width:52px;height:52px;border-radius:50%;border:2px solid var(--neon);background:rgba(0,0,20,.55);color:#fff;font-size:.62rem;line-height:1.1;font-weight:800;cursor:pointer;box-shadow:0 0 34px var(--neon);backdrop-filter:blur(4px)}
 #talk.listening{animation:pulse 1s infinite}@keyframes pulse{50%{box-shadow:0 0 60px var(--neon)}}
-#talkStatus{position:fixed;left:50%;transform:translateX(-50%);bottom:132px;z-index:90;background:rgba(0,0,15,.72);padding:8px 14px;border-radius:12px;max-width:92vw;text-align:center;display:none}
+#talkStatus{position:fixed;left:50%;transform:translateX(-50%);bottom:74px;z-index:90;background:rgba(0,0,15,.72);padding:8px 14px;border-radius:12px;max-width:92vw;text-align:center;display:none}
+.pop .words{display:block;width:100%;box-sizing:border-box;margin-top:10px;min-height:64px;resize:vertical;background:rgba(0,0,20,.35);color:#fff;border:1px solid var(--neon);border-radius:12px;padding:10px;font:inherit}.pop.active{outline:2px solid var(--neon);box-shadow:0 0 26px var(--neon)}.pop .wordslabel{display:block;margin-top:12px;font-size:.85rem;opacity:.9}
 .spark{position:fixed;z-index:80;pointer-events:none;font-size:22px;color:var(--neon);text-shadow:0 0 12px var(--neon);animation:spark .8s forwards}
 @keyframes spark{to{transform:translateY(-46px) scale(1.8);opacity:0}}
 footer{text-align:center;text-shadow:0 2px 6px #000;padding:30px 10px}
@@ -80,16 +81,17 @@ const bg=document.getElementById('bg');bg.style.backgroundImage=`url(${BG.gold})
 document.querySelectorAll('.types button[data-t]').forEach(b=>b.onclick=()=>{
  document.body.dataset.type=b.dataset.t;bg.style.backgroundImage=`url(${BG[b.dataset.t]})`;
  document.querySelectorAll('.types button[data-t]').forEach(x=>x.setAttribute('aria-pressed',x===b));});
-let z=61;
+let z=61,activePop=null;
+function setActive(p){document.querySelectorAll('.pop.active').forEach(x=>x.classList.remove('active'));activePop=p||null;if(p){p.classList.add('active');p.style.zIndex=z++}const st=document.getElementById('talkStatus');st.style.display='block';st.textContent='Talking to: '+(p?p.dataset.title:'Main — say: open ring, blog, games, menu')}
 function spark(x,y){for(let i=0;i<10;i++){const s=document.createElement('div');s.className='spark';s.textContent='✦';
  s.style.left=(x+(Math.random()*70-35))+'px';s.style.top=(y+(Math.random()*40-20))+'px';document.body.append(s);setTimeout(()=>s.remove(),850)}}
 function pop(title,body,x,y){const p=document.createElement('div');p.className='pop';p.style.zIndex=z++;
  p.style.left=Math.min(x||40,innerWidth-360)+'px';p.style.top=Math.max(10,(y||90)-40)+'px';
- p.innerHTML=`<div class="popbar"><span class="grip">⠿⠿</span><span>${title}</span>
- <button class="exp">Expand</button><button class="close" aria-label="Close">✕</button></div><div class="popbody">${body}</div>`;
- document.body.append(p);
+ p.dataset.title=title;p.innerHTML=`<div class="popbar"><span class="grip">⠿⠿</span><span>${title}</span>
+ <button class="exp">Expand</button><button class="close" aria-label="Close">✕</button></div><div class="popbody">${body}<label class="wordslabel">Your words — tap TALK and speak, no cursor needed</label><textarea class="words" placeholder="Your spoken words print here…"></textarea></div>`;
+ document.body.append(p);setActive(p);p.addEventListener('pointerdown',()=>setActive(p));
  const exp=p.querySelector('.exp');exp.onclick=()=>{p.classList.toggle('full');exp.textContent=p.classList.contains('full')?'Reduce':'Expand'};
- p.querySelector('.close').onclick=()=>p.remove();
+ p.querySelector('.close').onclick=()=>{const was=activePop===p;p.remove();if(was){const rest=document.querySelectorAll('.pop');setActive(rest.length?rest[rest.length-1]:null)}};
  const bar=p.querySelector('.popbar');let dx,dy,drag=false;
  bar.addEventListener('pointerdown',e=>{if(e.target.tagName==='BUTTON'||p.classList.contains('full'))return;drag=true;dx=e.clientX-p.offsetLeft;dy=e.clientY-p.offsetTop;bar.setPointerCapture(e.pointerId)});
  bar.addEventListener('pointermove',e=>{if(!drag)return;p.style.left=Math.max(0,Math.min(innerWidth-90,e.clientX-dx))+'px';p.style.top=Math.max(0,Math.min(innerHeight-70,e.clientY-dy))+'px'});
@@ -128,9 +130,19 @@ document.getElementById('menuBtn').onclick=e=>{spark(e.clientX,e.clientY);pop('M
 const talk=document.getElementById('talk'),st=document.getElementById('talkStatus');
 talk.onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
  st.style.display='block';
- if(!SR){st.textContent='Talk: your browser cannot hear here. Tap a window instead.';return}
- const r=new SR();r.lang='en-US';talk.classList.add('listening');st.textContent='Listening… say: open ring, blog, games, menu';
- r.onresult=e=>{const t=e.results[0][0].transcript.toLowerCase();st.textContent='You said: '+t;
+ const target=(activePop&&document.body.contains(activePop))?activePop:null;
+ if(!SR){st.textContent='Talk: your browser cannot hear here. Type in the box, or tap a window.';return}
+ const r=new SR();r.lang='en-US';r.interimResults=true;talk.classList.add('listening');
+ st.textContent=target?('Listening… talking to: '+target.dataset.title):'Listening… say: open ring, blog, games, menu';
+ r.onresult=e=>{let fin='',inter='';
+  for(const res of e.results){if(res.isFinal)fin+=res[0].transcript;else inter+=res[0].transcript}
+  if(inter&&!fin)st.textContent='Hearing: '+inter;
+  if(!fin)return;const said=fin.trim(),t=said.toLowerCase();
+  if(target){const box=target.querySelector('.words');
+   box.value=(box.value?box.value.replace(/\s+$/,'')+' ':'')+said;
+   box.dispatchEvent(new Event('input',{bubbles:true}));box.scrollTop=box.scrollHeight;
+   st.textContent='Talking to: '+target.dataset.title+' — printed in its box.';return}
+  st.textContent='You said: '+said;
   if(t.includes('ring'))location.href='https://next-xus.net/ring-of-12/';
   else if(t.includes('blog'))location.href='https://next-xus.net/nextxus-blog/';
   else if(t.includes('game'))location.href='https://next-xus.net/NextGames/';
