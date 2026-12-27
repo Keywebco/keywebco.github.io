@@ -126,6 +126,179 @@
     for (var j = 0; j < fallback.length; j++) fallback[j].parentNode.removeChild(fallback[j]);
   }
 
+
+  /* ---- Thorough Federation menu (Dec 27, 2026, Roger's design) ----
+     One tree directory of everything, shared by all four sites.
+     Narrow, lightly shaded, transparent box; big easy letters;
+     popup search: Federation only, or the whole Web. */
+  var MENU = [
+    ['The Four Sites', [
+      ['Home — next-xus.net', 'https://next-xus.net/'],
+      ['Codex & Library — next-xus.org', 'https://next-xus.org/'],
+      ['Business & Systems — next-xus.biz', 'https://next-xus.biz/'],
+      ['Guides & Satellites — next-xus.info', 'https://next-xus.info/'],
+      ['Hydra — talk to her', 'https://nhcf-hydra.vercel.app/']
+    ]],
+    ['Ask & Talk', [
+      ['Hydra', 'https://nhcf-hydra.vercel.app/'],
+      ['Ask the Ring of Twelve', 'https://next-xus.net/ring-of-12/ask.html'],
+      ['Federation Chat', 'https://next-xus.net/nextxus-chat/'],
+      ['The Shared Mind — Sim room', 'https://next-xus.net/nextxus-sim/'],
+      ['Council Chamber', 'https://next-xus.net/nextxus-agent-zero/council-chamber/']
+    ]],
+    ['Read & Learn', [
+      ['Galactic Library', 'https://next-xus.org/library/'],
+      ['Blog', 'https://next-xus.net/nextxus-blog/'],
+      ['Archives', 'https://next-xus.net/nextxus-archives/'],
+      ['Research Hub', 'https://next-xus.net/nextxus-research-hub/'],
+      ['AI Courses', 'https://next-xus.net/nextxus-ai-course-hub/'],
+      ['Papers on Academia.edu', 'https://independent.academia.edu/RogerKeyserling'],
+      ['Magazines on Flipboard', 'https://flipboard.com/@NextXus']
+    ]],
+    ['Make & Do — Tools', [
+      ['All Tools', 'https://next-xus.net/nextxus-tools/'],
+      ['Story Engine Blueprint — writer', 'https://next-xus.net/nextxus-tools/story-engine-blueprint/'],
+      ['Story Engine — Federation edition', 'https://next-xus.net/nextxus-tools/story-engine-blueprint/federation.html'],
+      ['Video Background Maker', 'https://next-xus.net/nextxus-tools/video-background-maker.html'],
+      ['Sovereign Tools', 'https://next-xus.net/sovereigntools/'],
+      ['Build a Website', 'https://next-xus.net/nextxus-build-website/']
+    ]],
+    ['Play — Games', [
+      ['All Games', 'https://next-xus.net/NextGames/'],
+      ['Mastery Games — Bingo & Match-3', 'https://next-xus.net/NextGames/mastery-games/'],
+      ['Dragons', 'https://next-xus.net/dragon/']
+    ]],
+    ['Listen — Music & Podcast', [
+      ['Music Home', 'https://next-xus.net/nextxus-music/'],
+      ['Music Player', 'https://next-xus.net/nextxus-music/player.html'],
+      ['Podcast Center', 'https://next-xus.net/nextxus-music/podcast.html'],
+      ['YouTube — Keyhole Today', 'https://www.youtube.com/@keyholetoday']
+    ]],
+    ['Buy — Tokens & Store', [
+      ['Sovereign Store — tokens', 'https://next-xus.biz/sovereign-store.html'],
+      ['Store', 'https://next-xus.net/store.html'],
+      ['Business & Systems', 'https://next-xus.biz/']
+    ]],
+    ['The Federation Itself', [
+      ['Senate', 'https://next-xus.net/nextxus-senate/'],
+      ["God's Eye — every node, one page", 'https://next-xus.net/federation-gods-eye/'],
+      ['System Directory', 'https://next-xus.info/federation-directory.html'],
+      ['Universe Hub', 'https://next-xus.net/nextxus-agent-zero/universe/'],
+      ['Microsites', 'https://next-xus.net/nextxus-agent-zero/microsites/'],
+      ['How We Work — Process', 'https://next-xus.net/nextxus-process/'],
+      ['Data Layouts — YAML', 'https://next-xus.net/nextxus-yaml/']
+    ]],
+    ['Code & Records — GitHub', [
+      ['All Code — Keywebco', 'https://github.com/Keywebco'],
+      ['The Brain', 'https://github.com/Keywebco/nextxus-brain'],
+      ['YAML Database', 'https://github.com/Keywebco/nextxus-yaml']
+    ]]
+  ];
+
+  function buildMenu() {
+    if (document.querySelector('.nx-menu-btn')) return;
+    if (document.body && document.body.getAttribute('data-nx-chrome') === 'off') return;
+    try { if (new URLSearchParams(location.search).get('embed') === '1') return; } catch (e) {}
+    var style = document.createElement('style');
+    style.textContent =
+      '.nx-menu-btn{position:fixed;right:14px;bottom:14px;z-index:99999;font:700 18px/1.2 system-ui,sans-serif;' +
+      'padding:14px 20px;border-radius:999px;border:2px solid rgba(212,175,55,.9);cursor:pointer;' +
+      'background:rgba(10,16,32,.82);color:#fff;box-shadow:0 4px 18px rgba(0,0,0,.45)}' +
+      '.nx-menu-btn:focus-visible{outline:3px solid #ffd75e;outline-offset:2px}' +
+      '.nx-menu{position:fixed;right:10px;bottom:74px;z-index:99999;width:min(350px,94vw);max-height:82vh;overflow:auto;' +
+      'background:rgba(12,18,36,.88);backdrop-filter:blur(6px);border:1px solid rgba(212,175,55,.55);border-radius:14px;' +
+      'padding:14px 16px;color:#fff;font:17px/1.45 system-ui,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.5)}' +
+      '.nx-menu[hidden]{display:none}' +
+      '.nx-menu h2{font-size:19px;margin:0 0 4px;color:#ffd75e}' +
+      '.nx-menu p{margin:0 0 10px;font-size:14px;color:#dbe4ff}' +
+      '.nx-menu input{width:100%;box-sizing:border-box;font-size:17px;padding:10px;border-radius:8px;border:1px solid #8fa3d9;margin-bottom:8px}' +
+      '.nx-menu .nx-searchrow{display:flex;gap:8px;margin-bottom:12px}' +
+      '.nx-menu .nx-searchrow button{flex:1;font:700 15px system-ui,sans-serif;padding:10px 6px;border-radius:8px;cursor:pointer;' +
+      'border:1px solid rgba(212,175,55,.8);background:rgba(212,175,55,.16);color:#fff}' +
+      '.nx-menu details{border-top:1px solid rgba(255,255,255,.18);padding:6px 0}' +
+      '.nx-menu summary{cursor:pointer;font-weight:700;font-size:17px;padding:6px 2px;color:#ffe9a8}' +
+      '.nx-menu ul{list-style:none;margin:4px 0 8px;padding:0 0 0 14px;border-left:2px solid rgba(212,175,55,.4)}' +
+      '.nx-menu li{margin:2px 0}' +
+      '.nx-menu a{color:#fff;text-decoration:none;display:block;padding:7px 8px;border-radius:6px}' +
+      '.nx-menu a:hover,.nx-menu a:focus{background:rgba(212,175,55,.22);outline:none}';
+    document.head.appendChild(style);
+
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'nx-menu-btn';
+    btn.textContent = '☰ All Federation';
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-controls', 'nx-federation-menu');
+
+    var panel = document.createElement('nav');
+    panel.className = 'nx-menu';
+    panel.id = 'nx-federation-menu';
+    panel.hidden = true;
+    panel.setAttribute('aria-label', 'All Federation directory');
+
+    var tree = MENU.map(function (cat, i) {
+      var items = cat[1].map(function (l) {
+        return '<li data-nx-item="' + esc((cat[0] + ' ' + l[0]).toLowerCase()) + '"><a href="' + esc(l[1]) + '">' + esc(l[0]) + '</a></li>';
+      }).join('');
+      return '<details' + (i === 0 ? ' open' : '') + '><summary>' + esc(cat[0]) + '</summary><ul>' + items + '</ul></details>';
+    }).join('');
+
+    panel.innerHTML =
+      '<h2>All Federation</h2>' +
+      '<p>Everything, on every site. Type to filter, or search.</p>' +
+      '<input type="search" id="nx-menu-filter" placeholder="Find anything…" aria-label="Filter menu">' +
+      '<div class="nx-searchrow">' +
+      '<button type="button" id="nx-search-fed">Search Federation</button>' +
+      '<button type="button" id="nx-search-web">Search Web</button>' +
+      '</div>' + tree;
+
+    document.body.appendChild(panel);
+    document.body.appendChild(btn);
+
+    function setMenu(open) {
+      panel.hidden = !open;
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '✕ Close' : '☰ All Federation';
+      if (open) { var f = panel.querySelector('#nx-menu-filter'); if (f) f.focus(); }
+    }
+    btn.addEventListener('click', function () { setMenu(panel.hidden); });
+    document.addEventListener('keydown', function (e) {
+      if ((e.key === 'Escape' || e.key === 'Esc') && !panel.hidden) { setMenu(false); btn.focus(); }
+    });
+
+    var filter = panel.querySelector('#nx-menu-filter');
+    filter.addEventListener('input', function () {
+      var q = filter.value.trim().toLowerCase();
+      panel.querySelectorAll('details').forEach(function (d) {
+        var any = false;
+        d.querySelectorAll('li').forEach(function (li) {
+          var show = !q || li.getAttribute('data-nx-item').indexOf(q) !== -1;
+          li.style.display = show ? '' : 'none';
+          if (show) any = true;
+        });
+        d.style.display = any ? '' : 'none';
+        if (q && any) d.open = true;
+      });
+    });
+
+    function doSearch(federationOnly) {
+      var q = filter.value.trim();
+      if (!q) { filter.focus(); return; }
+      var query = federationOnly
+        ? q + ' (site:next-xus.net OR site:next-xus.org OR site:next-xus.biz OR site:next-xus.info)'
+        : q;
+      window.open('https://www.google.com/search?q=' + encodeURIComponent(query), '_blank', 'noopener');
+    }
+    panel.querySelector('#nx-search-fed').addEventListener('click', function () { doSearch(true); });
+    panel.querySelector('#nx-search-web').addEventListener('click', function () { doSearch(false); });
+    filter.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') { e.preventDefault(); doSearch(true); }
+    });
+  }
+
+  var _nxBuild = build;
+  build = function () { _nxBuild(); buildMenu(); };
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', build);
   else build();
 })();
