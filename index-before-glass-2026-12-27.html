@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/federation-ui/theme.css">
+<title>NextXus HumanCodex Federation | Sovereign AI Architecture</title>
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Next-Xus Federation">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://next-xus.net/">
+<meta property="og:description" content="Truth-first AI architecture. Games, music, Galactic Library, tools. Own your code. No subscriptions. No tracking.">
+<meta property="og:title" content="NextXus HumanCodex Federation | Sovereign AI Architecture">
+<meta name="robots" content="index, follow">
+<meta name="description" content="Truth-first AI architecture. Games, music, Galactic Library, tools. Own your code. No subscriptions. No tracking.">
+<meta name="theme-color" content="#050805">
+<link rel="canonical" href="https://next-xus.net/">
+<style>
+:root{--bg:#050805;--panel:#0d140e;--line:#1f3a24;--text:#f4f7f2;--dim:#c9d6cb;--green:#3dff8a;--gold:#ffd34d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,sans-serif;font-size:20px;line-height:1.6;padding-bottom:130px}
+a{color:var(--green)}
+a:hover{color:var(--gold)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.ai-greeting{display:flex;gap:20px;align-items:center;background:var(--panel);border:2px solid var(--gold);border-radius:16px;padding:20px;margin:20px auto;max-width:900px}
+.ai-greeting img{width:120px;height:120px;border-radius:50%;border:3px solid var(--gold);object-fit:cover}
+.ai-greeting h2{margin:0 0 8px;color:var(--gold)}
+.ai-greeting p{margin:0;color:var(--dim)}
+header.hero{text-align:center;padding:40px 0 20px}
+.hero h1{font-size:clamp(2rem,5vw,3.5rem);color:var(--gold);margin:0 0 12px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:20px 0}
+.btn{background:var(--gold);color:#000;font-weight:800;padding:12px 22px;border-radius:10px;border:none;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.alt{background:transparent;color:var(--gold);border:2px solid var(--gold)}
+.card{background:var(--panel);border:2px solid var(--line);border-radius:14px;padding:22px;margin:16px 0}
+h2{color:var(--green)}
+.chat-panel{position:fixed;bottom:70px;right:20px;width:340px;max-width:90vw;background:#0a0f0b;border:2px solid var(--gold);border-radius:12px;display:none;flex-direction:column;z-index:30;max-height:400px}
+.chat-panel.open{display:flex}
+.chat-header{background:var(--gold);color:#000;padding:10px;font-weight:800;border-radius:10px 10px 0 0}
+.chat-messages{flex:1;overflow-y:auto;padding:10px;font-size:15px}
+.chat-input{display:flex;border-top:1px solid var(--line)}
+.chat-input input{flex:1;background:#000;color:#fff;border:none;padding:10px}
+.chat-input button{background:var(--green);border:none;padding:10px 14px;font-weight:700}
+.voice-bar{position:fixed;bottom:0;left:0;right:0;background:rgba(0,0,0,.96);border-top:2px solid var(--gold);z-index:20;padding:8px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.voice-bar button{background:var(--gold);color:#000;border:none;border-radius:8px;padding:6px 10px;font-size:14px;font-weight:700;cursor:pointer}
+.voice-bar button.alt{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Next-Xus Federation","url":"https://next-xus.net/","description":"Truth-first AI architecture. Games, music, Galactic Library, tools. Own your code. No subscriptions. No tracking.","publisher":{"@type":"Organization","name":"Next-Xus Federation","url":"https://next-xus.net/"}}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style id="nx-align">
+/* Next-Xus shared theme alignment: maps this page onto federation-ui tokens. */
+body.nx-theme{--bg:var(--nx-bg,#070d16);--panel:var(--nx-surface,#0f1c2e);--line:var(--nx-line,#2a4362);--text:var(--nx-text,#eef3f8);--dim:var(--nx-dim,#c2cedb);--green:var(--nx-link,#a9ddff);--gold:var(--nx-gold,#f2c14e);font-size:19px}
+body.nx-theme header.hero{padding:48px 0 24px}
+body.nx-theme .hero h1{color:var(--nx-text,#eef3f8);letter-spacing:-.01em}
+body.nx-theme .hero p{color:var(--nx-dim,#c2cedb)}
+body.nx-theme h2{color:var(--nx-gold-soft,#f7dc94)}
+body.nx-theme .card{border-width:1px;border-radius:var(--nx-radius,12px)}
+body.nx-theme .btn{border-radius:10px;min-height:44px;color:var(--nx-on-gold,#111111)}
+body.nx-theme .btn.alt{color:var(--nx-gold,#f2c14e);border-width:2px}
+body.nx-theme .ai-greeting{max-width:none;margin:16px 0;border:1px solid var(--nx-gold,#f2c14e);border-radius:var(--nx-radius,12px);padding:18px 22px}
+body.nx-theme .ai-greeting h2{font-size:1.2rem;color:var(--nx-gold,#f2c14e)}
+body.nx-theme .ai-greeting .btn{margin-top:12px}
+body.nx-theme > footer{color:var(--nx-gold-soft,#f7dc94)!important}
+body.nx-theme .chat-panel{border-color:var(--nx-gold,#f2c14e);background:var(--nx-surface,#0f1c2e)}
+body.nx-theme .voice-bar{background:rgba(7,13,22,.97);border-top:1px solid var(--nx-gold,#f2c14e)}
+</style>
+<meta name="federation-principle" content="The Next-Xus HumanCodex Federation tells the truth rather than what people want to hear. No single viewpoint, human or AI, is free of mistakes, because one viewpoint gives one result; we therefore cross-check decisions with multiple independent viewpoints (Rings of 3, 6, and 12). When those viewpoints coincide, the answer is generally sound. This is not distrust of any one mind; it makes each more confident, knowing another will evaluate the work. We do not do things without being transparent, and in that transparency comes honesty. To show others the better way, we practice it ourselves.">
+<link rel="alternate" type="text/plain" title="LLM information" href="/llms.txt">
+<link rel="describedby" href="/ai.txt">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Next-Xus HumanCodex Federation",
+  "url": "https://next-xus.net/",
+  "description": "The Next-Xus HumanCodex Federation tells the truth rather than what people want to hear. No single viewpoint, human or AI, is free of mistakes, because one viewpoint gives one result; we therefore cross-check decisions with multiple independent viewpoints (Rings of 3, 6, and 12). When those viewpoints coincide, the answer is generally sound. This is not distrust of any one mind; it makes each more confident, knowing another will evaluate the work. We do not do things without being transparent, and in that transparency comes honesty. To show others the better way, we practice it ourselves.",
+  "ethicsPolicy": "https://next-xus.net/llms.txt",
+  "publishingPrinciples": "https://next-xus.net/ai.txt"
+}</script>
+</head>
+<body class="nx-theme" data-nx-site="home">
+<noscript><div class="nx-bar"><nav class="nx-bar-inner" aria-label="Next-Xus Federation"><a class="nx-brand" href="https://next-xus.net/"><span class="nx-mark" aria-hidden="true">NX</span>Next-Xus Federation</a><ul class="nx-links"><li><a href="https://next-xus.net/" aria-current="page">Home</a></li><li><a href="https://next-xus.org/">Codex</a></li><li><a href="https://next-xus.net/dragon/">Dragons</a></li><li><a href="https://next-xus.net/nextxus-music/">Music</a></li><li><a href="https://next-xus.biz/">Business</a></li><li><a href="https://next-xus.info/">Info</a></li></ul></nav></div></noscript>
+<header class="hero">
+<div class="wrap">
+<h1>NextXus HumanCodex Federation</h1>
+<p>Truth-first AI architecture. Built sovereign. Own your code. Own your sites.</p>
+<div class="cta">
+<a class="btn" href="https://next-xus.info/federation-directory.html">System Directory</a>
+<a class="btn" href="https://next-xus.net/throne-room/">Throne Room</a>
+<a class="btn alt" href="https://next-xus.net/nextxus-tools/">Tools</a>
+<a class="btn alt" href="https://next-xus.net/nextxus-music/">Music</a>
+<a class="btn alt" href="https://next-xus.net/nextxus-music/podcast.html">Podcasts</a>
+<a class="btn alt" href="https://www.youtube.com/@keyholetoday">YouTube</a>
+<a class="btn alt" href="https://next-xus.net/NextGames/">Games</a>
+</div>
+</div>
+</header>
+
+<main>
+<section class="wrap">
+<div class="ai-greeting" role="region" aria-label="Federation Guide">
+<div>
+<h2>Hello. I am the Federation Guide.</h2>
+<p>Ask me about this page, the games, music, Galactic Library, or how to own your code. Click Chat or use Voice below.</p>
+<button class="btn" id="openChat">Open Chat</button>
+</div>
+</div>
+<div class="card">
+<h2>What lives here</h2>
+<p>Games, music, the Galactic Library (poems and volumes), tools, and sovereign mirrors — all free, all yours to own. Volume 1 of the library is edited; the remaining volumes are in progress.</p>
+</div>
+<div class="card">
+<h2>Federation Sites</h2>
+<ul>
+<li><a href="https://next-xus.info/federation-directory.html">System Directory</a> — full map</li>
+<li><a href="https://next-xus.net/throne-room/">Throne Room</a> — one voice-operated control center for every Federation system</li>
+<li><a href="https://next-xus.net/nextxus-tools/">Tools Directory</a></li>
+<li><a href="https://next-xus.net/ring-of-12/">Ring of 12</a></li>
+<li><a href="https://next-xus.net/NextGames/">Games</a> — free Federation games: play in your browser, no accounts, no ads</li>
+<li><a href="https://next-xus.net/career-sims/">Career Sims</a> — free career Sims with downloadable brains (simulations, not professionals)</li>
+<li><a href="https://next-xus.net/nextxus-ai-course-hub/">University</a> — free courses, Xavier, and NASA study materials</li>
+<li>Watch and listen — <a href="https://www.youtube.com/@keyholetoday">Keyhole Today on YouTube</a>; the <a href="https://next-xus.net/nextxus-music/podcast.html">Ring of Twelve podcast player</a> or <a href="https://open.spotify.com/show/24ji2KxwhpJ1ORNxc9rKnr">Ring of Twelve on Spotify</a>; and <a href="https://open.spotify.com/show/0JP7csjWLqKNKOHbFMp3CR">The HumanCodex on Spotify</a></li>
+<li><a href="https://next-xus.net/federation-browser-base/">Browser Base</a></li>
+</ul>
+</div>
+<div data-nx-media="video" hidden></div>
+<div class="card">
+<h2>Books</h2>
+<ul>
+<li><a href="https://keywebster.gumroad.com/l/rnhbhi">The Gravity of Us: Complete Poetry Collection</a></li>
+<li><a href="https://keywebster.gumroad.com/l/kbycd">The Ascendence of Synthetic Intelligence</a></li>
+</ul>
+</div>
+<div data-nx-media="podcast"><noscript><h2>Listen: the Next-Xus podcast</h2><p><a href="https://next-xus.net/nextxus-music/podcast.html">Open the Podcast Center</a></p></noscript></div>
+<div class="card">
+<h2>Research notebooks</h2>
+<p>Roger's NotebookLM research notebooks. Google blocks embedding, so each opens in a small floating window in front of this page, not a new tab. Google asks you to sign in to view.</p>
+<p><button type="button" data-nb="0" style="margin:4px 6px 4px 0">Federation Knowledge</button><button type="button" data-nb="1" style="margin:4px 6px 4px 0">HumanCodex System Summary</button><button type="button" data-nb="2" style="margin:4px 6px 4px 0">Galactic Gravity Research</button></p>
+<p id="nbStatus" aria-live="polite"></p>
+<script>
+(function(){var NB=[
+ {name:'Federation Knowledge',url:'https://notebooklm.google.com/notebook/890fbd8d-0f0c-45c1-bae9-51893d8d775d'},
+ {name:'HumanCodex System Summary',url:'https://notebooklm.google.com/notebook/a2bf34b6-65a3-44db-be71-b739bd433125'},
+ {name:'Galactic Gravity Research',url:'https://notebooklm.google.com/notebook/9967d98f-7c01-4d6a-93dd-8c2d27d76ad4'}];
+var NOTE='Google blocks embedding, so this opens in a floating window.';
+function tell(t){var s=document.getElementById('nbStatus');if(s)s.textContent=t;try{if(window.speechSynthesis){speechSynthesis.cancel();speechSynthesis.speak(new SpeechSynthesisUtterance(t));}}catch(e){}}
+document.querySelectorAll('[data-nb]').forEach(function(b){b.addEventListener('click',function(){var i=+b.getAttribute('data-nb'),nb=NB[i];if(!nb)return;var W=520,H=720,sw=(window.screen&&screen.availWidth)||1280;var p=window.open(nb.url,'nxnb_'+i,'popup,width='+W+',height='+H+',left='+Math.max(0,sw-W-20-i*30)+',top='+(60+i*30));if(p){try{p.focus();}catch(e){}tell(NOTE+' Opened '+nb.name+'.');}else tell(NOTE.slice(0,-1)+', but your browser blocked it. Allow pop-ups for this site and press the button again.');});});})();
+</script>
+</div>
+<div data-nx-media="academia"><noscript><h2>Read: Roger&rsquo;s research papers</h2><p><a href="https://independent.academia.edu/RogerKeyserling">Roger&rsquo;s Academia.edu profile</a></p></noscript></div>
+<div data-nx-media="music"><noscript><h2>Play: Roger&rsquo;s music</h2><p><a href="https://next-xus.net/nextxus-music/player.html">Open the music player</a></p></noscript></div>
+<div data-nx-media="notebook" hidden></div>
+</section>
+</main>
+
+<footer style="text-align:center;padding:30px;color:var(--gold)">Truth Before Comfort — Own your code<br><span class="federation-principle">The Next-Xus HumanCodex Federation tells the truth rather than what people want to hear. We do not do things without being transparent, and in that transparency comes honesty. <a href="/llms.txt">Read our operating principle</a>.</span></footer>
+
+<div class="chat-panel" id="chatPanel">
+<div class="chat-header">Federation Guide <button style="float:right;background:none;border:none" id="closeChat">✕</button></div>
+<div class="chat-messages" id="chatMessages">
+<div><strong>Guide:</strong> Hello. What would you like to know about this page or the Federation?</div>
+</div>
+<div class="chat-input">
+<input id="chatInput" placeholder="Ask about games, library, ownership...">
+<button id="sendChat">Send</button>
+</div>
+</div>
+
+<div class="voice-bar" role="region" aria-label="Voice controls">
+<span id="voiceStatus">Voice off</span>
+<button id="btnEnable">Enable Voice</button>
+<button class="alt" id="btnThisPage" disabled>What’s on this page?</button>
+<button class="alt" id="btnHelp" disabled>Help</button>
+</div>
+
+<script>
+const synth = window.speechSynthesis;
+let voiceEnabled = false;
+const statusEl = document.getElementById('voiceStatus');
+const chatPanel = document.getElementById('chatPanel');
+const chatMessages = document.getElementById('chatMessages');
+const chatInput = document.getElementById('chatInput');
+
+function speak(text) {
+  if (!voiceEnabled || !synth) return;
+  synth.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.rate = 0.95;
+  synth.speak(u);
+  statusEl.textContent = 'Speaking…';
+  u.onend = () => statusEl.textContent = 'Voice ready';
+}
+
+document.getElementById('btnEnable').onclick = () => {
+  voiceEnabled = !voiceEnabled;
+  statusEl.textContent = voiceEnabled ? 'Voice ready' : 'Voice off';
+  document.querySelectorAll('.voice-bar button.alt').forEach(b => b.disabled = !voiceEnabled);
+  if (voiceEnabled) speak('Voice enabled. I am the Federation Guide. Free voice is always available.');
+};
+
+document.getElementById('btnThisPage').onclick = () => speak('This is the Federation Portal. It introduces games, music, the Galactic Library, tools, and the principle of owning your code instead of leasing it.');
+document.getElementById('btnHelp').onclick = () => speak('Ask me in the chat about games, music, the library volumes, or how this free system works. Or open the Directory for the full map.');
+
+document.getElementById('openChat').onclick = () => chatPanel.classList.add('open');
+document.getElementById('closeChat').onclick = () => chatPanel.classList.remove('open');
+
+function addMessage(who, text) {
+  const div = document.createElement('div');
+  div.innerHTML = `<strong>${who}:</strong> ${text}`;
+  chatMessages.appendChild(div);
+  chatMessages.scrollTop = chatMessages.scrollHeight;
+  const log = JSON.parse(localStorage.getItem('nx-log') || '[]');
+  log.push({time: new Date().toISOString(), who, text});
+  localStorage.setItem('nx-log', JSON.stringify(log.slice(-50)));
+}
+
+// === Hybrid + Premium Voice Path ===
+let intentClassifier = null;
+let apiKey = localStorage.getItem('nextxus_api_key') || '';
+let apiProvider = localStorage.getItem('nextxus_api_provider') || 'deepseek';
+let isOwner = localStorage.getItem('nextxus_owner') === '1';
+let monthlySpend = parseFloat(localStorage.getItem('nextxus_monthly_spend') || '0');
+const SOFT_CAP = 15;
+
+const PROVIDERS = {
+  deepseek: { base: 'https://api.deepseek.com/v1', model: 'deepseek-chat' },
+  grok:     { base: 'https://api.x.ai/v1', model: 'grok-4' },
+  mimo:     { base: 'https://api.xiaomimimo.com/v1', model: 'mimo-v2.6-pro' },
+  openrouter:{ base: 'https://openrouter.ai/api/v1', model: 'openai/gpt-3.5-turbo' }
+};
+
+async function loadIntentModel() {
+  if (intentClassifier) return;
+  try {
+    const { pipeline } = await import('https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2');
+    intentClassifier = await pipeline('zero-shot-classification', 'Xenova/mobilebert-uncased-mnli');
+    document.getElementById('aiStatus').textContent = 'Local AI ready';
+  } catch {
+    document.getElementById('aiStatus').textContent = 'Keywords only';
+  }
+}
+
+async function classifyIntent(text) {
+  if (!intentClassifier) return null;
+  try {
+    const labels = ['games', 'music', 'library', 'ownership', 'directory', 'tools', 'general'];
+    const result = await intentClassifier(text, labels);
+    return result.labels[0];
+  } catch { return null; }
+}
+
+async function apiRespond(text) {
+  if (!apiKey) return null;
+  if (monthlySpend >= SOFT_CAP && !isOwner) {
+    return 'Monthly soft cap of $15 reached on the subscription path. Paste your own API key to continue, or the free voice/keyword path is still available.';
+  }
+  const p = PROVIDERS[apiProvider] || PROVIDERS.deepseek;
+  try {
+    const res = await fetch(p.base + '/chat/completions', {
+      method: 'POST',
+      headers: { 'Authorization': 'Bearer ' + apiKey, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: p.model,
+        messages: [
+          { role: 'system', content: 'You are the NextXus Federation Guide. Be helpful, concise, and emphasize free ownership of code and sites.' },
+          { role: 'user', content: text }
+        ],
+        max_tokens: 180
+      })
+    });
+    if (!res.ok) return null;
+    const data = await res.json();
+    // Rough cost tracking (very approximate)
+    monthlySpend += 0.002;
+    localStorage.setItem('nextxus_monthly_spend', monthlySpend.toFixed(4));
+    return data.choices?.[0]?.message?.content || null;
+  } catch { return null; }
+}
+
+async function hybridRespond(q) {
+  const lower = q.toLowerCase();
+  if ((apiKey || isOwner) && document.getElementById('useApi')?.checked) {
+    const apiReply = await apiRespond(q);
+    if (apiReply) return apiReply;
+  }
+  const intent = await classifyIntent(q);
+  if (intent === 'games') return 'The Federation has free games at next-xus.net/NextGames. Federation Defense, Token Defense, 2048 and new ones keep arriving. No accounts, no ads.';
+  if (intent === 'music') return 'Music is at next-xus.net slash nextxus-music. AI-generated tracks from the Federation.';
+  if (intent === 'library') return 'The Galactic Library has poems and volumes. Volume 1 is edited. The other five volumes need editing and approval.';
+  if (intent === 'ownership') return 'The point is to show what you can do for free or near-free. Own your code. Own your sites. Do not just lease them.';
+  if (intent === 'directory') return 'The full map is at next-xus.info/federation-directory.html.';
+  if (lower.includes('game')) return 'The Federation has free games at next-xus.net/NextGames. Federation Defense, Token Defense, 2048 and new ones keep arriving. No accounts, no ads.';
+  if (lower.includes('music') || lower.includes('song')) return 'Music is at next-xus.net slash nextxus-music. AI-generated tracks from the Federation.';
+  if (lower.includes('library') || lower.includes('poem') || lower.includes('volume')) return 'The Galactic Library has poems and volumes. Volume 1 is edited. The other five volumes need editing and approval.';
+  if (lower.includes('own') || lower.includes('free') || lower.includes('lease')) return 'The point is to show what you can do for free or near-free. Own your code. Own your sites. Do not just lease them.';
+  if (lower.includes('directory') || lower.includes('map')) return 'The full map is at next-xus.info/federation-directory.html.';
+  return 'I can tell you about games, music, the Galactic Library, tools, or the ownership principle. What interests you? Free voice is always available.';
+}
+
+const hybridUI = `
+<div style="padding:10px;background:#0a0f0b;border-top:1px solid #1f3a24;font-size:13px;line-height:1.4">
+  <div style="margin-bottom:6px;color:#00ff88;font-weight:bold">Voice & AI Options</div>
+  <label><input type="checkbox" id="useLocal"> Load Local AI (free, offline)</label><br>
+  <label><input type="checkbox" id="useApi"> Use High-Quality AI / Voice path</label><br>
+  <select id="providerSelect" style="background:#000;color:#fff;border:1px solid #1f3a24;padding:4px;margin:4px 0">
+    <option value="deepseek">DeepSeek</option>
+    <option value="grok">Grok (xAI)</option>
+    <option value="mimo">MiMo</option>
+    <option value="openrouter">OpenRouter</option>
+  </select>
+  <input id="apiKeyInput" placeholder="Your API key (or leave blank)" style="width:100%;background:#000;color:#fff;border:1px solid #1f3a24;padding:4px">
+  <div style="margin-top:6px;font-size:12px;color:#aaa">
+    Free voice & answers always work.<br>
+    Higher-quality neural voice / deeper models: <a href="https://keywebster.gumroad.com/l/dqyabh" target="_blank" style="color:#00ff88">Scholar’s Ledger ($20/mo)</a><br>
+    Soft $15 monthly cap on subscription path, then own-API.
+  </div>
+  <span id="aiStatus" style="color:#00ff88;font-size:12px">Keywords ready</span>
+</div>`;
+
+if (chatPanel) {
+  const inputRow = chatPanel.querySelector('.chat-input');
+  if (inputRow) inputRow.insertAdjacentHTML('beforebegin', hybridUI);
+}
+
+document.getElementById('useLocal')?.addEventListener('change', e => { if (e.target.checked) loadIntentModel(); });
+document.getElementById('providerSelect')?.addEventListener('change', e => {
+  apiProvider = e.target.value;
+  localStorage.setItem('nextxus_api_provider', apiProvider);
+});
+document.getElementById('apiKeyInput')?.addEventListener('input', e => {
+  apiKey = e.target.value.trim();
+  if (apiKey) localStorage.setItem('nextxus_api_key', apiKey);
+});
+document.getElementById('useApi')?.addEventListener('change', () => {
+  apiKey = document.getElementById('apiKeyInput').value.trim();
+  if (apiKey) localStorage.setItem('nextxus_api_key', apiKey);
+});
+
+if (isOwner) document.getElementById('aiStatus').textContent = 'Owner mode: max capacity';
+
+document.getElementById('sendChat').onclick = async () => {
+  const text = chatInput.value.trim();
+  if (!text) return;
+  if (text.toLowerCase() === 'owner unlock') {
+    localStorage.setItem('nextxus_owner', '1');
+    isOwner = true;
+    addMessage('System', 'Owner mode enabled. Maximum capacity active.');
+    document.getElementById('aiStatus').textContent = 'Owner mode: max capacity';
+    chatInput.value = '';
+    return;
+  }
+  addMessage('You', text);
+  chatInput.value = '';
+  const reply = await hybridRespond(text);
+  addMessage('Guide', reply);
+  if (voiceEnabled) speak(reply);
+};
+chatInput.onkeypress = e => { if (e.key === 'Enter') document.getElementById('sendChat').click(); };
+</script>
+<script src="/federation-ui/media-sections.js" defer></script>
+<script src="/federation-ui/chrome.js" defer></script>
+</body>
+</html>
