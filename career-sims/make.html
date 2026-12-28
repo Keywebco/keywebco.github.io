@@ -130,5 +130,6 @@ $("dl-yaml").addEventListener("click", () => brain && NXCanon.download(brain.id 
 $("cp").addEventListener("click", async () => { if (!brain) return; const ok = await NXCanon.copy(NXCanon.renderPrompt(brain, canon)); $("cp").textContent = ok ? "Prompt copied" : "Copy failed"; setTimeout(() => $("cp").textContent = "Copy ready prompt", 2500); });
 $("open").addEventListener("click", () => { if (!brain) return; try { localStorage.setItem("careersims_custom_brain", JSON.stringify(brain)); location.href = "sim.html?custom=1"; } catch (e) { $("msg").textContent = "This browser would not save the brain. Download it instead."; } });
 </script>
+<script src="https://next-xus.net/federation-ui/chrome.js" defer></script>
 </body>
 </html>

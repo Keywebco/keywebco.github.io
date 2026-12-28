@@ -168,4 +168,6 @@ talk.onclick=()=>{const SR=window.SpeechRecognition||window.webkitSpeechRecognit
    box.scrollTop=box.scrollHeight;st.textContent='Talking to: '+target.dataset.title+' — printed in its box.'}
   else st.textContent='You said: '+said+' — push a face, then TALK, and words print in that mind’s box.'};
  r.onend=()=>talk.classList.remove('listening');r.onerror=()=>{talk.classList.remove('listening');st.textContent='Talk could not hear. Try again.'};r.start()};
-</script></body></html>
+</script>
+<script src="https://next-xus.net/federation-ui/chrome.js" defer></script>
+</body></html>
