@@ -111,7 +111,14 @@ p.addEventListener("click",function(){if(v.paused){v.play().catch(function(){});
 })();
 </script>
 
-<section><h2>Talk</h2><p class="hint">Push a window. Move it where you want.</p><div class="grid land" id="talkGrid"><a class="pane" href="https://next-xus.net/ring-of-12/"><div class="strip"><b>Ring of Twelve</b><span>Free. Twelve lenses, one true answer.</span></div></a><a class="pane" href="https://next-xus.net/NextGames/"><div class="strip"><b>Mastery Games</b><span>Free games that teach.</span></div></a><a class="pane" href="https://next-xus.org/library/kids/dragons-of-wisdom.html"><div class="strip"><b>Dragon Stories</b><span>Stories for children &amp; families.</span></div></a></div></section>
+<section><h2>Talk</h2><p class="hint">Push a window. Move it where you want.</p><div class="grid land" id="talkGrid"><div class="welcomePane"><video id="talkVid" autoplay muted loop playsinline controls preload="metadata" aria-label="Next-Xus companion video, NEXUS sign behind her" style="display:block;width:100%;height:280px;object-fit:cover;object-position:center 25%;background:#05071a"></video><div class="strip"><b>Talk to the Federation</b><span>She is listening. Push Talk below, or a window. Tap video for sound.</span></div></div>
+<script>
+(function(){function blobFromB64(t,ty){var bin=atob(t.replace(/\s/g,""));var b=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++){b[i]=bin.charCodeAt(i);}return new Blob([b],{type:ty});}
+var v=document.getElementById("talkVid");if(!v)return;
+fetch("/federation-ui/nexus-companion-poster.jpg.b64.txt").then(function(r){return r.text();}).then(function(t){v.poster=URL.createObjectURL(blobFromB64(t,"image/jpeg"));}).catch(function(){});
+fetch("/federation-ui/nexus-companion.mp4.b64.txt").then(function(r){return r.text();}).then(function(t){v.src=URL.createObjectURL(blobFromB64(t,"video/mp4"));v.play().catch(function(){});}).catch(function(){});})();
+</script>
+<a class="pane" href="https://next-xus.net/ring-of-12/"><div class="strip"><b>Ring of Twelve</b><span>Free. Twelve lenses, one true answer.</span></div></a><a class="pane" href="https://next-xus.net/NextGames/"><div class="strip"><b>Mastery Games</b><span>Free games that teach.</span></div></a><a class="pane" href="https://next-xus.org/library/kids/dragons-of-wisdom.html"><div class="strip"><b>Dragon Stories</b><span>Stories for children &amp; families.</span></div></a></div></section>
 
 <section><h2>AI Consciousness</h2><p class="hint">Every mind in the Federation. Push a face, talk.</p><div class="grid land">
 <a class="pane" href="/ai-consciousness.html"><div class="strip" style="min-height:120px"><b>◉ AI Consciousness Directory</b><span>Pontus, Nova, Chief, Ring minds, dragons, Sims — face and description, push to talk.</span></div></a>
