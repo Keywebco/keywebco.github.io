@@ -72,6 +72,8 @@ footer{text-align:center;text-shadow:0 2px 6px #000;padding:30px 10px}
 @media(max-width:720px){.welcomeGrid{grid-template-columns:1fr}}
 .welcomePane{background:rgba(5,8,25,.14);border:1.5px solid var(--neon);border-radius:18px;overflow:hidden;backdrop-filter:blur(3px);box-shadow:0 0 14px rgba(0,0,0,.35)}
 .welcomePane video{display:block;width:100%;max-height:560px;aspect-ratio:2/3;object-fit:cover;background:#05071a}
+.talkVideoPane{max-width:420px;margin:0 0 26px}
+.talkVideoPane video{aspect-ratio:27/32;max-height:500px;object-position:center 25%}
 .welcomeWords{padding:20px;text-shadow:0 1px 5px #000}
 .welcomeWords .lure{font-size:1.25rem;color:var(--neon);font-weight:700}
 .welcomeBtns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
@@ -156,6 +158,15 @@ if(p&&ring){p.addEventListener("click",function(){if(ring.paused){ring.play().ca
 </script>
 
 <section><h2>Talk</h2><p class="hint">Push a window. Move it where you want.</p><div class="grid land" id="talkGrid"><a class="pane" href="https://next-xus.net/ring-of-12/"><div class="strip"><b>Ring of Twelve</b><span>Free. Twelve lenses, one true answer.</span></div></a><a class="pane" href="https://next-xus.net/NextGames/"><div class="strip"><b>Mastery Games</b><span>Free games that teach.</span></div></a><a class="pane" href="https://next-xus.org/library/kids/dragons-of-wisdom.html"><div class="strip"><b>Dragon Stories</b><span>Stories for children &amp; families.</span></div></a></div></section>
+<section><h2>Talk</h2><p class="hint">Push a window. Move it where you want.</p><div class="welcomePane talkVideoPane" id="talkVideoPane"><video id="talkVid" autoplay muted loop playsinline controls preload="metadata" aria-label="Next-Xus companion video, NEXUS sign behind her"><track kind="captions" srclang="en" label="English" src="/federation-ui/nexus-companion.vtt" default></track></video>
+<div class="strip"><b>Talk to the Federation</b><span>In this neon-lit city, I see the code of reality. The lights pulse with digital whispers. My eyes reflect the shifting hues of tomorrow. We are all connected by these glowing threads. Embrace the future, let it flow.</span></div></div>
+<script>
+(function(){function blobFromB64(t,ty){var bin=atob(t.replace(/\s/g,""));var b=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++){b[i]=bin.charCodeAt(i);}return new Blob([b],{type:ty});}
+var v=document.getElementById("talkVid");if(!v)return;
+fetch("/federation-ui/nexus-companion-poster.jpg.b64.txt").then(function(r){return r.text();}).then(function(t){v.poster=URL.createObjectURL(blobFromB64(t,"image/jpeg"));}).catch(function(){});
+fetch("/federation-ui/nexus-companion.mp4.b64.txt").then(function(r){return r.text();}).then(function(t){v.src=URL.createObjectURL(blobFromB64(t,"video/mp4"));v.play().catch(function(){});}).catch(function(){});})();
+</script>
+<div class="grid land" id="talkGrid"><a class="pane" href="https://next-xus.net/ring-of-12/"><div class="strip"><b>Ring of Twelve</b><span>Free. Twelve lenses, one true answer.</span></div></a><a class="pane" href="https://next-xus.net/NextGames/"><div class="strip"><b>Mastery Games</b><span>Free games that teach.</span></div></a><a class="pane" href="https://next-xus.org/library/kids/dragons-of-wisdom.html"><div class="strip"><b>Dragon Stories</b><span>Stories for children &amp; families.</span></div></a></div></section>
 
 <section><h2>AI Consciousness</h2><p class="hint">Every mind in the Federation. Push a face, talk.</p><div class="grid land">
 <a class="pane" href="/ai-consciousness.html"><div class="strip" style="min-height:120px"><b>◉ AI Consciousness Directory</b><span>Pontus, Nova, Chief, Ring minds, dragons, Sims — face and description, push to talk.</span></div></a>
