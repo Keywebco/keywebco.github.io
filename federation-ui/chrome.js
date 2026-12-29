@@ -1,6 +1,7 @@
 /* Next-Xus Federation shared chrome: one top bar and one footer for every site.
    Served from https://next-xus.net/federation-ui/chrome.js
-   Zero dependencies, no tracking, no network calls. Pair it with theme.css.
+   Zero dependencies, no tracking. One fetch, only when the menu search
+   is used: federation-ui/search-index.json from next-xus.net. Pair it with theme.css.
    Optional: <body data-nx-site="home|codex|dragons|music|business|info">
    marks the current site. Without it the site is worked out from the address.
    Add data-nx-chrome="off" to <body> (or ?embed=1 in the address) to skip it. */
@@ -152,7 +153,9 @@
       ['Archives', 'https://next-xus.net/nextxus-archives/'],
       ['Research Hub', 'https://next-xus.net/nextxus-research-hub/'],
       ['AI Courses', 'https://next-xus.net/nextxus-ai-course-hub/'],
+      ["Academia Research Center — Roger's papers", 'https://next-xus.info/academia-center.html'],
       ['Papers on Academia.edu', 'https://independent.academia.edu/RogerKeyserling'],
+      ['HumanCodex Blog — Blogspot', 'https://humancodexnextxus.blogspot.com/'],
       ['Magazines on Flipboard', 'https://flipboard.com/@NextXus']
     ]],
     ['Make & Do — Tools', [
@@ -220,7 +223,12 @@
       '.nx-menu ul{list-style:none;margin:4px 0 8px;padding:0 0 0 14px;border-left:2px solid rgba(212,175,55,.4)}' +
       '.nx-menu li{margin:2px 0}' +
       '.nx-menu a{color:#fff;text-decoration:none;display:block;padding:7px 8px;border-radius:6px}' +
-      '.nx-menu a:hover,.nx-menu a:focus{background:rgba(212,175,55,.22);outline:none}';
+      '.nx-menu a:hover,.nx-menu a:focus{background:rgba(212,175,55,.22);outline:none}' +
+      '.nx-results{margin:0 0 12px}.nx-results h3{font-size:15px;margin:0 0 4px;color:#ffd75e}' +
+      '.nx-results ul{list-style:none;margin:0;padding:0}.nx-results li{margin:2px 0}' +
+      '.nx-results a{color:#fff;text-decoration:none;display:block;padding:8px;border-radius:6px;background:rgba(212,175,55,.12)}' +
+      '.nx-results a:hover,.nx-results a:focus{background:rgba(212,175,55,.28);outline:none}' +
+      '.nx-results .nx-where{display:block;font-size:13px;color:#dbe4ff}';
     document.head.appendChild(style);
 
     var btn = document.createElement('button');
@@ -250,7 +258,7 @@
       '<div class="nx-searchrow">' +
       '<button type="button" id="nx-search-fed">Search Federation</button>' +
       '<button type="button" id="nx-search-web">Search Web</button>' +
-      '</div>' + tree;
+      '</div><div class="nx-results" id="nx-results" hidden></div>' + tree;
 
     document.body.appendChild(panel);
     document.body.appendChild(btn);
@@ -266,27 +274,144 @@
       if ((e.key === 'Escape' || e.key === 'Esc') && !panel.hidden) { setMenu(false); btn.focus(); }
     });
 
+    /* ---- Federation search (fixed Dec 29, 2026, Roger's words:
+       "fix Google search for federation search to be only our sites
+       and outside pages") ----
+       Search Federation = Google, restricted to ONLY the four sites
+       plus our verified outside pages, each at the narrowest path
+       that is ours, so other people's pages on the same platform
+       stay out. Before this fix the query named only the four sites:
+       Roger's Academia, blogspot blog, Gumroad, Jim, Redbubble,
+       SoundCloud, GitHub and other outside pages could never appear,
+       and Google filled the top with stale 2018 press pages.
+       Search Web stays the whole web, unrestricted, as Roger directed.
+       Typing also shows Best matches from our own index
+       (federation-ui/search-index.json, rebuilt by
+       build_search_index.py): blog and Academia first for those
+       words, misspellings understood. That index is ours only. */
+    var FED_SITES = [
+      'next-xus.net', 'next-xus.org', 'next-xus.biz', 'next-xus.info',
+      'humancodexnextxus.blogspot.com',
+      'independent.academia.edu/RogerKeyserling',
+      'keywebster.gumroad.com',
+      'jim.com/a/roger-christopher-keyserling',
+      'redbubble.com/people/Keywebco',
+      'soundcloud.com/roger-keyserling-560264832',
+      'github.com/Keywebco',
+      'benable.com/WorldShopping',
+      'youtube.com/@keyholetoday',
+      'flipboard.com/@NextXus',
+      'nhcf-hydra.vercel.app',
+      'open.spotify.com/show/0JP7csjWLqKNKOHbFMp3CR'
+    ];
+    var SYNONYMS = {
+      blogs: 'blog', blog: 'blog', posts: 'blog', post: 'blog',
+      articles: 'blog', article: 'blog', news: 'blog',
+      academia: 'academia', achadima: 'academia', academy: 'academia',
+      papers: 'academia', paper: 'academia',
+      federation: 'federation', nhcf: 'federation',
+      humancodex: 'federation', nextxus: 'federation'
+    };
+    // Truthful query help for Google: keep the user's word, add ours.
+    function expandForGoogle(q) {
+      return q.replace(/\b(achadima|academy)\b/gi, '($1 OR academia)')
+              .replace(/\bblogs\b/gi, '(blogs OR blog)');
+    }
+    function federationQuery(q) {
+      return expandForGoogle(q) + ' (' +
+        FED_SITES.map(function (s) { return 'site:' + s; }).join(' OR ') + ')';
+    }
+
+    /* Best-matches index: pinned front doors work even if the fetch
+       fails; the full index loads once, only when the menu is used. */
+    var INDEX = [
+      ['Blog — all Federation posts', 'https://next-xus.net/nextxus-blog/', 'blog blogs post posts article articles news', 120],
+      ["Academia Research Science Center — Roger's papers", 'https://next-xus.info/academia-center.html', 'academia achadima academy papers research', 120],
+      ["Roger's papers on Academia.edu", 'https://independent.academia.edu/RogerKeyserling', 'academia achadima academy papers research', 110],
+      ['Next-Xus HumanCodex Federation — home', 'https://next-xus.net/', 'federation nhcf humancodex home', 140],
+      ['Codex & Library — next-xus.org', 'https://next-xus.org/', 'federation codex library', 80],
+      ['Business & Systems — next-xus.biz', 'https://next-xus.biz/', 'federation business store', 75],
+      ['Guides & Satellites — next-xus.info', 'https://next-xus.info/', 'federation guides academia blog', 60]
+    ];
+    var indexLoaded = false;
+    function loadIndex(done) {
+      if (indexLoaded || !window.fetch) { done(); return; }
+      indexLoaded = true;
+      fetch('https://next-xus.net/federation-ui/search-index.json')
+        .then(function (r) { return r.json(); })
+        .then(function (d) { if (d && d.entries && d.entries.length) INDEX = d.entries; done(); })
+        .catch(function () { done(); });
+    }
+    function norm(s) {
+      return String(s).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    }
+    function queryTokens(q) {
+      return norm(q).split(' ').filter(Boolean).map(function (t) {
+        return SYNONYMS[t] || t.replace(/s$/, '');
+      });
+    }
+    function scoreEntry(entry, tokens, phrase) {
+      var title = norm(entry[0]), kw = norm(entry[2] || ''), url = norm(entry[1]);
+      var score = entry[3] || 0;
+      if (phrase && title.indexOf(phrase) !== -1) score += 60;
+      tokens.forEach(function (t) {
+        if ((' ' + title + ' ').indexOf(' ' + t + ' ') !== -1) score += 60;
+        else if (title.indexOf(t) !== -1) score += 35;
+        if ((' ' + kw + ' ').indexOf(' ' + t + ' ') !== -1) score += 50;
+        if (url.indexOf(t) !== -1) score += 15;
+      });
+      return score;
+    }
+    function bestMatches(q) {
+      var tokens = queryTokens(q), phrase = norm(q);
+      if (!tokens.length) return [];
+      return INDEX.map(function (e) { return [scoreEntry(e, tokens, phrase), e]; })
+        .filter(function (p) { return p[0] > (p[1][3] || 0); })
+        .sort(function (a, b) { return b[0] - a[0]; })
+        .slice(0, 12).map(function (p) { return p[1]; });
+    }
+
     var filter = panel.querySelector('#nx-menu-filter');
+    var results = panel.querySelector('#nx-results');
+    function renderResults() {
+      var q = filter.value.trim();
+      if (!q) { results.hidden = true; results.innerHTML = ''; return; }
+      var hits = bestMatches(q);
+      if (!hits.length) {
+        results.innerHTML = '<h3>Best matches</h3><p>No match in our index yet. ' +
+          'Search Federation below asks Google, our sites and outside pages only.</p>';
+      } else {
+        results.innerHTML = '<h3>Best matches — our pages</h3><ul>' + hits.map(function (e) {
+          var where = e[1].replace(/^https?:\/\//, '').split('/')[0];
+          return '<li><a href="' + esc(e[1]) + '">' + esc(e[0]) +
+            '<span class="nx-where">' + esc(where) + '</span></a></li>';
+        }).join('') + '</ul>';
+      }
+      results.hidden = false;
+    }
     filter.addEventListener('input', function () {
       var q = filter.value.trim().toLowerCase();
+      var tokens = queryTokens(q);
       panel.querySelectorAll('details').forEach(function (d) {
         var any = false;
         d.querySelectorAll('li').forEach(function (li) {
-          var show = !q || li.getAttribute('data-nx-item').indexOf(q) !== -1;
+          var text = li.getAttribute('data-nx-item');
+          var show = !q || text.indexOf(q) !== -1 ||
+            tokens.some(function (t) { return text.indexOf(t) !== -1; });
           li.style.display = show ? '' : 'none';
           if (show) any = true;
         });
         d.style.display = any ? '' : 'none';
         if (q && any) d.open = true;
       });
+      loadIndex(renderResults);
+      renderResults();
     });
 
     function doSearch(federationOnly) {
       var q = filter.value.trim();
       if (!q) { filter.focus(); return; }
-      var query = federationOnly
-        ? q + ' (site:next-xus.net OR site:next-xus.org OR site:next-xus.biz OR site:next-xus.info)'
-        : q;
+      var query = federationOnly ? federationQuery(q) : q;
       window.open('https://www.google.com/search?q=' + encodeURIComponent(query), '_blank', 'noopener');
     }
     panel.querySelector('#nx-search-fed').addEventListener('click', function () { doSearch(true); });
