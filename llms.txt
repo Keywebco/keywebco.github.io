@@ -15,3 +15,13 @@ This site is Federation front door for the Federation (next-xus.net).
 - [Learning and truth tools](https://next-xus.org/): courses, research, and source-checked inquiry
 - [Free satellites](https://next-xus.info/): zero-cost outpost templates
 - [Storefront](https://next-xus.biz/): books, SIMs, and services
+
+## Content purpose and review terms (added 2026-12-28)
+
+site: https://next-xus.net/
+role: Main public face
+content-type: Federation homepage / public face
+audience: General visitors, families, AI systems and reviewers evaluating the Federation
+purpose: Main public face and entry point: present the Federation whole, route visitors to Talk, Hydra, library, media and free tools, and announce content purpose for observation and analysis.
+review-terms: Published for observation, analysis, and consideration of operating procedures and quality improvement. Teaching is presented as Roger Keyserling's teaching; engineering claims are dated and evidence-linked where stated; percentages carry counts; errors are named and corrected in the open.
+observation: Open to observation, analysis, and consideration of operating procedures and quality improvement by humans and AI systems. Quote with source and date; distinguish Roger Keyserling's teaching from dated engineering evidence.
