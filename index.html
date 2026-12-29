@@ -111,6 +111,50 @@ p.addEventListener("click",function(){if(v.paused){v.play().catch(function(){});
 })();
 </script>
 
+<!-- Faces of the Federation + duality ring. Added 2026-12-29 from Roger Keyserling's assets. Role labels are proposals awaiting Roger's naming, not canon names. -->
+<section id="faces" aria-label="Faces of the Federation">
+<style>
+#faces .facesGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+#faces figure{margin:0;border-radius:18px;overflow:hidden;background:rgba(20,16,48,.55);border:1px solid rgba(255,215,130,.35);backdrop-filter:blur(6px)}
+#faces figure img,#faces figure video{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#120e2e}
+#faces figcaption{padding:10px 12px;font-size:.95rem;line-height:1.35}
+#faces figcaption b{display:block;font-size:1.02rem}
+#faces .ringWrap{margin-top:14px;border-radius:18px;overflow:hidden;background:rgba(10,8,32,.6);border:1px solid rgba(255,215,130,.35)}
+#faces .ringWrap video{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#05030f}
+#faces .ringCap{padding:10px 12px}
+#faces button{margin:0 8px 10px 12px;padding:8px 14px;border-radius:999px;border:1px solid rgba(255,215,130,.6);background:rgba(40,30,90,.7);color:inherit;cursor:pointer}
+@media (max-width:560px){#faces .facesGrid{grid-template-columns:repeat(2,1fr)}}
+</style>
+<h2>Faces of the Federation</h2>
+<p class="hint">Proposed roles, awaiting Roger's naming. No names are canon yet.</p>
+<div class="facesGrid">
+<figure><img data-face-src="/federation-ui/faces/crystal-poster.jpg.b64.txt" alt="Woman with violet pink and teal crystal panels around her eyes, metallic blue lips, neon city behind her"><figcaption><b>Welcome / Hydra poster</b><span>Proposed role. The face that greets you.</span></figcaption></figure>
+<figure><img data-face-src="/federation-ui/faces/white-android.jpg.b64.txt" alt="White android woman with amber eyes and green circuit traces on her cheeks and neck"><figcaption><b>Companion / education</b><span>Proposed role. Calm teacher energy.</span></figcaption></figure>
+<figure><img data-face-src="/federation-ui/faces/gold-circuit.jpg.b64.txt" alt="Grey android woman with blue eyes, gold circuit lines on her forehead and an orange scan line across her eyes"><figcaption><b>Truth Check / Lens</b><span>Proposed role. She scans the claim.</span></figcaption></figure>
+<figure><img data-face-src="/federation-ui/faces/red-guardian.jpg.b64.txt" alt="Dark man with glowing red ring eyes and a red seam down his face, orange interface behind him"><figcaption><b>Sentinel / guardian</b><span>Proposed role. He watches the gate.</span></figcaption></figure>
+<figure><img data-face-src="/federation-ui/faces/blue-guide.jpg.b64.txt" alt="Man in a black high collar with a blue temple implant and a circular display behind him"><figcaption><b>Guide / companion</b><span>Proposed role. He walks with you.</span></figcaption></figure>
+<figure><video id="pinkLoopVid" autoplay muted loop playsinline controls preload="metadata" aria-label="Short silent loop of the crystal-panel woman in a pink blazer speaking in a neon city"></video><figcaption><b>Talk avatar</b><span>Proposed role. Short silent loop.</span></figcaption></figure>
+</div>
+<div class="ringWrap">
+<video id="dualityRingVid" autoplay muted loop playsinline controls preload="metadata" aria-label="Silent animation of orange and blue particle streams spiralling into a ring, bursting into white, then dissolving to embers"></video>
+<div class="ringCap"><b>Two streams, one ring.</b> <span>Spark and Lens. Orange and blue, duality held together, neither erased.</span></div>
+<button type="button" id="ringPause">Pause ring</button>
+</div>
+</section>
+<script>
+(function(){
+function blobFromB64(txt,type){var bin=atob(txt.replace(/\s/g,""));var bytes=new Uint8Array(bin.length);for(var i=0;i<bin.length;i++){bytes[i]=bin.charCodeAt(i);}return new Blob([bytes],{type:type});}
+function loadB64(url,type,cb){fetch(url).then(function(r){if(!r.ok)throw new Error(r.status);return r.text();}).then(function(t){cb(URL.createObjectURL(blobFromB64(t,type)));}).catch(function(){});}
+document.querySelectorAll("#faces img[data-face-src]").forEach(function(img){loadB64(img.getAttribute("data-face-src"),"image/jpeg",function(u){img.src=u;});});
+var pink=document.getElementById("pinkLoopVid");
+if(pink){loadB64("/federation-ui/faces/pink-loop-poster.jpg.b64.txt","image/jpeg",function(u){pink.poster=u;});loadB64("/federation-ui/faces/pink-loop.mp4.b64.txt","video/mp4",function(u){pink.src=u;pink.play().catch(function(){});});}
+var ring=document.getElementById("dualityRingVid");
+if(ring){loadB64("/federation-ui/faces/duality-ring-poster.jpg.b64.txt","image/jpeg",function(u){ring.poster=u;});loadB64("/federation-ui/faces/duality-ring.mp4.b64.txt","video/mp4",function(u){ring.src=u;ring.play().catch(function(){});});}
+var p=document.getElementById("ringPause");
+if(p&&ring){p.addEventListener("click",function(){if(ring.paused){ring.play().catch(function(){});p.textContent="Pause ring";}else{ring.pause();p.textContent="Play ring";}});}
+})();
+</script>
+
 <section><h2>Talk</h2><p class="hint">Push a window. Move it where you want.</p><div class="grid land" id="talkGrid"><a class="pane" href="https://next-xus.net/ring-of-12/"><div class="strip"><b>Ring of Twelve</b><span>Free. Twelve lenses, one true answer.</span></div></a><a class="pane" href="https://next-xus.net/NextGames/"><div class="strip"><b>Mastery Games</b><span>Free games that teach.</span></div></a><a class="pane" href="https://next-xus.org/library/kids/dragons-of-wisdom.html"><div class="strip"><b>Dragon Stories</b><span>Stories for children &amp; families.</span></div></a></div></section>
 
 <section><h2>AI Consciousness</h2><p class="hint">Every mind in the Federation. Push a face, talk.</p><div class="grid land">
