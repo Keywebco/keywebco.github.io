@@ -206,7 +206,9 @@
     try { if (new URLSearchParams(location.search).get('embed') === '1') return; } catch (e) {}
     var style = document.createElement('style');
     style.textContent =
-      '.nx-menu-btn{position:fixed;right:14px;bottom:14px;z-index:99999;font:700 18px/1.2 system-ui,sans-serif;' +
+      '.nx-menu-btn{position:fixed;right:14px;bottom:14px;z-index:99999;font:700 18px/1.2 system-ui,sans-serif;display:flex;align-items:center;gap:10px;' +
+      '.nx-menu-btn img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid rgba(212,175,55,.9);flex:0 0 auto;background:#120e2e}' +
+      '#kidsFloat{display:none!important}' +
       'padding:14px 20px;border-radius:999px;border:2px solid rgba(212,175,55,.9);cursor:pointer;' +
       'background:rgba(10,16,32,.82);color:#fff;box-shadow:0 4px 18px rgba(0,0,0,.45)}' +
       '.nx-menu-btn:focus-visible{outline:3px solid #ffd75e;outline-offset:2px}' +
@@ -236,7 +238,13 @@
     var btn = document.createElement('button');
     btn.type = 'button';
     btn.className = 'nx-menu-btn';
-    btn.textContent = '☰ All Federation';
+    btn.innerHTML = '<img alt="" aria-hidden="true"><span>\u2630 All Federation</span>';
+    /* Roger Dec 30 2026: one combined control \u2014 circular face brought in, oblong menu pill, menu + system search together. No stacked duplicate. */
+    fetch('/federation-ui/faces/crystal-poster.jpg.b64.txt').then(function(r){return r.text();}).then(function(txt){
+      var bin=atob(txt.replace(/\s/g,''));var bytes=new Uint8Array(bin.length);
+      for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+      btn.querySelector('img').src=URL.createObjectURL(new Blob([bytes],{type:'image/jpeg'}));
+    }).catch(function(){ var im=btn.querySelector('img'); if(im)im.remove(); });
     btn.setAttribute('aria-expanded', 'false');
     btn.setAttribute('aria-controls', 'nx-federation-menu');
 
@@ -268,7 +276,7 @@
     function setMenu(open) {
       panel.hidden = !open;
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      btn.textContent = open ? '✕ Close' : '☰ All Federation';
+      var lbl=btn.querySelector('span'); if(lbl)lbl.textContent=open?'\u2715 Close':'\u2630 All Federation';
       if (open) { var f = panel.querySelector('#nx-menu-filter'); if (f) f.focus(); }
     }
     btn.addEventListener('click', function () { setMenu(panel.hidden); });
