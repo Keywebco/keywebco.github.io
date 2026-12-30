@@ -19,6 +19,7 @@
     { id: 'info',     label: 'Info',     href: 'https://next-xus.info/' }
   ];
   var FOOT_EXTRA = [
+    { label: 'Comic Library', href: 'https://next-xus.net/comic-library/' },
     { label: 'Galactic Library', href: 'https://next-xus.org/library/' },
     { label: 'System Directory', href: 'https://next-xus.info/federation-directory.html' },
     { label: 'Code on GitHub', href: 'https://github.com/Keywebco' },
@@ -148,6 +149,7 @@
       ['Council Chamber', 'https://next-xus.net/nextxus-agent-zero/council-chamber/']
     ]],
     ['Read & Learn', [
+      ['Comic Library — the directives in pictures', 'https://next-xus.net/comic-library/'],
       ['Galactic Library', 'https://next-xus.org/library/'],
       ['Blog', 'https://next-xus.net/nextxus-blog/'],
       ['Archives', 'https://next-xus.net/nextxus-archives/'],
