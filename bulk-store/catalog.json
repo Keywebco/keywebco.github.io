@@ -1,0 +1,167 @@
+{
+ "updated": "2026-12-30",
+ "held": [
+  {
+   "title": "EchoCore",
+   "reason": "price discrepancy $5 list vs $10 card, held until verified"
+  }
+ ],
+ "items": [
+  {
+   "title": "The Directives \u2014 The 95% Truth Gate + the 73",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/qrjhdm",
+   "note": "Corrected download: Gate apart + 73 directives, 74 items. Former 112 was poems count."
+  },
+  {
+   "title": "The Gravity of Us: Complete Poetry Collection",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/rnhbhi",
+   "note": "Roger set $10 Dec 30. Gumroad checkout may still show $5 until raised."
+  },
+  {
+   "title": "The Ascendence of Synthetic Intelligence",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/kbycd",
+   "note": "Roger set $10 Dec 30. Gumroad checkout may still show $5 until raised."
+  },
+  {
+   "title": "Heart of the Gate",
+   "price": 5,
+   "fallback": "https://keywebster.gumroad.com/l/bdtad",
+   "note": "Screenplay, instant PDF."
+  },
+  {
+   "title": "Artificial Intelligence Bible (3-in-1)",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/sgtcze",
+   "note": ""
+  },
+  {
+   "title": "The Sovereign Mesh Protocol",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/auiqnf",
+   "note": ""
+  },
+  {
+   "title": "HumanCodex V2 Cathedral",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/jeeynk",
+   "note": ""
+  },
+  {
+   "title": "AI + The New Human Frontier",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/ysbzfe",
+   "note": ""
+  },
+  {
+   "title": "DeepSeek Architecture & Deployment",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/nadrc",
+   "note": ""
+  },
+  {
+   "title": "Master Generative AI & Deep Learning",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/ovbmcs",
+   "note": ""
+  },
+  {
+   "title": "The AI Practical Guide",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/djgvjx",
+   "note": ""
+  },
+  {
+   "title": "Science and the Scientific Method \u2013 The Codex Edition",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/veyzvd",
+   "note": ""
+  },
+  {
+   "title": "NexTxuS Federated Middleware",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/oihjh",
+   "note": ""
+  },
+  {
+   "title": "The NexTxuS Human Codex",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/qzgjhs",
+   "note": ""
+  },
+  {
+   "title": "The Immutable HumanCodex NextXus",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/benjxd",
+   "note": ""
+  },
+  {
+   "title": "Understanding Haiku",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/gpowew",
+   "note": ""
+  },
+  {
+   "title": "Rick And Dee",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/akvgn",
+   "note": ""
+  },
+  {
+   "title": "The Big Gay, Bi & Straight Dating Guide",
+   "price": 5,
+   "fallback": "https://keywebster.gumroad.com/l/wffrtf",
+   "note": ""
+  },
+  {
+   "title": "Emotion Equations",
+   "price": 5,
+   "fallback": "https://keywebster.gumroad.com/l/pcbjfk",
+   "note": ""
+  },
+  {
+   "title": "The Mirror in the Black Box",
+   "price": 10,
+   "fallback": "https://keywebster.gumroad.com/l/ahfwii",
+   "note": ""
+  },
+  {
+   "title": "Consultation",
+   "price": 75,
+   "fallback": "https://jim.com/a/roger-christopher-keyserling",
+   "note": "Service via Jim. Schedule after payment."
+  },
+  {
+   "title": "Address the Senate",
+   "price": 15,
+   "fallback": "https://jim.com/a/roger-christopher-keyserling",
+   "note": "Service via Jim."
+  },
+  {
+   "title": "Story Engine",
+   "price": 10,
+   "fallback": "https://jim.com/a/roger-christopher-keyserling",
+   "note": "2 tokens / $10."
+  },
+  {
+   "title": "Federation Token x1",
+   "price": 5,
+   "fallback": "https://jim.com/a/roger-christopher-keyserling",
+   "note": "Federation credit, not money/investment, no cash redemption."
+  },
+  {
+   "title": "Federation Token x2",
+   "price": 10,
+   "fallback": "https://jim.com/a/roger-christopher-keyserling",
+   "note": "Federation credit."
+  },
+  {
+   "title": "Federation Token x4",
+   "price": 20,
+   "fallback": "https://jim.com/a/roger-christopher-keyserling",
+   "note": "Federation credit."
+  }
+ ]
+}
