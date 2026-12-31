@@ -181,6 +181,7 @@
     ]],
     ['Buy — Tokens & Store', [
       ['Sovereign Store — tokens', 'https://next-xus.biz/sovereign-store.html'],
+      ['Bulk Store — Pick, Pay, We Fill', 'https://next-xus.net/bulk-store/'],
       ['Store', 'https://next-xus.net/store.html'],
       ['Business & Systems', 'https://next-xus.biz/']
     ]],
