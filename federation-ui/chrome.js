@@ -213,7 +213,7 @@
       '.nx-menu-btn img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid rgba(212,175,55,.9);flex:0 0 auto;background:#120e2e}' +
       '#kidsFloat{display:none!important}' +
       '.nx-menu-btn:focus-visible{outline:3px solid #ffd75e;outline-offset:2px}' +
-      '.nx-menu{position:fixed;right:10px;bottom:74px;z-index:99999;width:min(350px,94vw);max-height:82vh;overflow:auto;' +
+      '.nx-menu{box-sizing:border-box;position:fixed;right:10px;bottom:74px;z-index:99999;width:min(350px,94vw);max-height:82vh;overflow:auto;' +
       'background:rgba(12,18,36,.88);backdrop-filter:blur(6px);border:1px solid rgba(212,175,55,.55);border-radius:14px;' +
       'padding:14px 16px;color:#fff;font:17px/1.45 system-ui,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.5)}' +
       '.nx-menu[hidden]{display:none}' +
